@@ -21,7 +21,10 @@
     "1a1f021a639932a3": "2026-11-18T19:28:13Z",
     "1a1f021f2b00da81": "2026-11-18T19:28:31Z",
     "manual-MG-26.2.2-20261119": "2026-11-19T18:08:25Z",
-    "manual-MV-8.0.1-20261119": "2026-11-19T18:08:25Z"
+    "manual-MV-8.0.1-20261119": "2026-11-19T18:08:25Z",
+    "1a20f5c41091e70d": "2026-11-24T21:00:25Z",
+    "1a20fc9af1319e2a": "2026-11-24T22:59:58Z",
+    "1a211e38fecfdb63": "2026-11-25T08:47:27Z"
   },
   "announcements": [
     {
@@ -93,6 +96,16 @@
       "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-mx-security-amp-sd-wan-firmware-is-now/ba-p/5588032",
       "family": "MX",
       "version": "26.2.5"
+    },
+    {
+      "post_id": "5588664",
+      "slug": "a-new-beta-mv-cameras-firmware-is-now-available",
+      "releaseType": "beta",
+      "announced": "2026-11-24T21:00:25Z",
+      "post_subject": "A new Beta MV Cameras firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mv-cameras-firmware-is-now-available/ba-p/5588664",
+      "family": "MV",
+      "version": "8.0.2"
     }
   ]
 }

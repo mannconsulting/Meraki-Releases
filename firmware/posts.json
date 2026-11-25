@@ -2457,5 +2457,12 @@
     "subject": "A new Generally Available MX Security & SD-WAN firmware is now available",
     "post_time": "2026-11-18T19:00:23Z",
     "releaseType": "Generally Available"
+  },
+  "5588664": {
+    "status": "captured",
+    "key": "MV/8.0.2",
+    "subject": "A new Beta MV Cameras firmware is now available",
+    "post_time": "2026-11-24T21:00:25Z",
+    "releaseType": "beta"
   }
 }

@@ -1,0 +1,81 @@
+{
+  "family": "MV",
+  "version": "8.0.2",
+  "announcements": [
+    {
+      "post_id": "5588664",
+      "releaseType": "beta",
+      "announced": "2026-11-24T21:00:25Z",
+      "post_subject": "A new Beta MV Cameras firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mv-cameras-firmware-is-now-available/ba-p/5588664"
+    }
+  ],
+  "other_comments": [
+    {
+      "id": "5588703",
+      "author": "JamesT91",
+      "posted": "2026-11-25T08:47:27Z",
+      "text": "\"MV 8.0.2 includes maintenance and security patches for MV12, MV2, MV22, MV32, MV52, and MV72 series cameras.\" Finally! We have been pushing support for this since the security patches came out.",
+      "html": ""
+    }
+  ],
+  "source": "email",
+  "title": "Cameras software versions MV 8.0.2 changelog",
+  "changelog_comment_id": "5588669",
+  "changelog_author": "CMR",
+  "changelog_posted": "2026-11-24T22:59:58Z",
+  "sections": {
+    "Notice": [
+      "When configured for this version, MV21 & MV71 cameras will run MV4.15",
+      "MV 8.0.2 includes maintenance and security patches for MV12, MV2, MV22, MV32, MV52, and MV72 series cameras."
+    ],
+    "MV 8.0.2 Release Notes": [
+      "This page summarizes public-facing fixes and known issues for MV 8.0.2. It is intended for device administrators evaluating an upgrade or troubleshooting behaviour after deployment. Affected models and versions are limited to available confirmed engineering evidence."
+    ],
+    "Article contents": [
+      "Security fixes",
+      "Release summary",
+      "Known Issue Details"
+    ],
+    "Security fixes": [
+      "As part of Cisco's ongoing commitment to proactive security and product quality, the MV engineering team conducted a comprehensive internal security review. This review resulted in one or more software-hardening releases that address multiple internally discovered vulnerabilities. In addition to this, this release includes fixes for issues documented on the following Cisco Notices.",
+      "Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities",
+      "Cisco Meraki Security Hardening Release: October 2026 [for second generation cameras, fixes for third generation cameras were included in MV 8.0 firmware]"
+    ],
+    "Release summary": [
+      "This release includes 2 documented known issues."
+    ],
+    "Known issues": [
+      "IssueIDConfirmed affected modelsConfirmed affected versions",
+      "Restricted Bandwidth Mode may not reliably enable or disable | MV-38078 | MV53X and MV73 | MV 8.0; MV 8.0.2",
+      "HDR may make dewarped video appear zoomed in on MV93 | MV-40371 | MV93 | MV 8.0; MV 8.0.2"
+    ],
+    "Potential symptoms": [
+      "After Restricted Bandwidth Mode is enabled or disabled, motion analytics may not resume as expected. The camera may remain in the prior operating state, so motion events or recap images may not match the selected mode.",
+      "After HDR is enabled on an MV93, dewarped video in Vision Portal and Dashboard may appear zoomed in and show less of the scene. Support testing indicates that the camera continues to capture the full field of view; the reported change is in how the video player displays the feed."
+    ],
+    "Conditions": [
+      "Intermittent failures were observed while changing Restricted Bandwidth Mode on MV53X and MV73 cameras. Engineering testing shows approximately a 10% failure rate and the exact trigger is not fully characterized.",
+      "The issue is confirmed on MV93 with HDR enabled on MV 8.0 and MV 8.0.2. Testing did not reproduce it on MV 7.3.2 or on the HDR-capable MV63. Both Vision Portal and Dashboard show the displayed zoom."
+    ],
+    "Confirmed affected models": [
+      "MV53X, MV73",
+      "MV93 family"
+    ],
+    "Confirmed affected versions": [
+      "MV 8.0",
+      "MV 8.0.2",
+      "MV 8.0",
+      "MV 8.0.2"
+    ],
+    "Potential workarounds": [
+      "No workaround is confirmed. Contact Meraki Support if motion analytics do not resume after changing Restricted Bandwidth Mode.",
+      "Disabling HDR for the MV93 camera will restore the standard FoV on both Vision Portal and Dashboard."
+    ]
+  },
+  "text": "Cameras software versions MV 8.0.2 changelog\nNotice\nWhen configured for this version, MV21 & MV71 cameras will run MV4.15\nMV 8.0.2 includes maintenance and security patches for MV12, MV2, MV22, MV32, MV52, and MV72 series cameras.\nMV 8.0.2 Release Notes\nThis page summarizes public-facing fixes and known issues for MV 8.0.2. It is intended for device administrators evaluating an upgrade or troubleshooting behaviour after deployment. Affected models and versions are limited to available confirmed engineering evidence.\nArticle contents\nSecurity fixes\nRelease summary\nKnown Issue Details\nSecurity fixes\nAs part of Cisco's ongoing commitment to proactive security and product quality, the MV engineering team conducted a comprehensive internal security review. This review resulted in one or more software-hardening releases that address multiple internally discovered vulnerabilities. In addition to this, this release includes fixes for issues documented on the following Cisco Notices.\nCisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities\nCisco Meraki Security Hardening Release: October 2026 [for second generation cameras, fixes for third generation cameras were included in MV 8.0 firmware]\nRelease summary\nThis release includes 2 documented known issues.\nKnown issues\nIssueIDConfirmed affected modelsConfirmed affected versions\nRestricted Bandwidth Mode may not reliably enable or disable | MV-38078 | MV53X and MV73 | MV 8.0; MV 8.0.2\nHDR may make dewarped video appear zoomed in on MV93 | MV-40371 | MV93 | MV 8.0; MV 8.0.2\nKnown Issue Details\nMV-38078 - Restricted Bandwidth Mode may not reliably enable or disable Motion Analytics\nPotential symptoms\nAfter Restricted Bandwidth Mode is enabled or disabled, motion analytics may not resume as expected. The camera may remain in the prior operating state, so motion events or recap images may not match the selected mode.\nConditions\nIntermittent failures were observed while changing Restricted Bandwidth Mode on MV53X and MV73 cameras. Engineering testing shows approximately a 10% failure rate and the exact trigger is not fully characterized.\nConfirmed affected models\nMV53X, MV73\nConfirmed affected versions\nMV 8.0\nMV 8.0.2\nPotential workarounds\nNo workaround is confirmed. Contact Meraki Support if motion analytics do not resume after changing Restricted Bandwidth Mode.\nMV-40371 - HDR may make dewarped video appear zoomed in on MV93\nPotential symptoms\nAfter HDR is enabled on an MV93, dewarped video in Vision Portal and Dashboard may appear zoomed in and show less of the scene. Support testing indicates that the camera continues to capture the full field of view; the reported change is in how the video player displays the feed.\nConditions\nThe issue is confirmed on MV93 with HDR enabled on MV 8.0 and MV 8.0.2. Testing did not reproduce it on MV 7.3.2 or on the HDR-capable MV63. Both Vision Portal and Dashboard show the displayed zoom.\nConfirmed affected models\nMV93 family\nConfirmed affected versions\nMV 8.0\nMV 8.0.2\nPotential workarounds\nDisabling HDR for the MV93 camera will restore the standard FoV on both Vision Portal and Dashboard.",
+  "html": "<H1 id=\"toc-hId--242318536\">Cameras software versions MV 8.0.2 changelog</H1>\n  <DIV class=\"\">\n   <H2 id=\"toc-hId-448242938\">Notice</H2>\n   <UL>\n    <LI><P class=\"\">When configured for this version, MV21 &amp; MV71 cameras will run MV4.15</P></LI>\n    <LI><P class=\"\">MV 8.0.2 includes maintenance and security patches for MV12, MV2, MV22, MV32, MV52, and MV72 series cameras.</P></LI>\n   </UL>\n   <H2 id=\"toc-hId--1359211525\"><FONT size=\"5\"><SPAN>MV 8.0.2&nbsp;Release Notes</SPAN></FONT></H2>\n  </DIV>\n  <P>This page summarizes public-facing&nbsp;fixes and known issues for MV 8.0.2.&nbsp;It is intended for device administrators evaluating an upgrade or troubleshooting behaviour after deployment. Affected models and versions are limited to available confirmed engineering evidence.&nbsp;</P>\n  <DIV class=\"\">\n   <H2 id=\"toc-hId-1128301308\">Article contents</H2>\n   <UL>\n    <LI><A title=\"MV 8.0.2 Release Notes\" href=\"https://documentation.meraki.com/IoT/MV_-_Smart_Cameras/Product_Information/Compatibility_and_Firmware/MV_8.0.2_Release_Notes?_gl=1*1eccmxb*_ga*MTAxMTg5MzEzNS4xNzY4MDczODM4*_ga_DG2DVWGCGW*czE3OTU1NjA5MzIkbzI0NyRnMSR0MTc5NTU2MDk1MSRqNDEkbDAkaDA.#Security_fixes\" target=\"_blank\" rel=\"internal noopener nofollow noreferrer\">Security fixes</A></LI>\n    <LI><A title=\"MV 8.0.2 Release Notes\" href=\"https://documentation.meraki.com/IoT/MV_-_Smart_Cameras/Product_Information/Compatibility_and_Firmware/MV_8.0.2_Release_Notes?_gl=1*1eccmxb*_ga*MTAxMTg5MzEzNS4xNzY4MDczODM4*_ga_DG2DVWGCGW*czE3OTU1NjA5MzIkbzI0NyRnMSR0MTc5NTU2MDk1MSRqNDEkbDAkaDA.#Release_summary\" target=\"_blank\" rel=\"internal noopener nofollow noreferrer\">Release summary</A></LI>\n    <LI><A title=\"MV 8.0.2 Release Notes\" href=\"https://documentation.meraki.com/IoT/MV_-_Smart_Cameras/Product_Information/Compatibility_and_Firmware/MV_8.0.2_Release_Notes?_gl=1*1eccmxb*_ga*MTAxMTg5MzEzNS4xNzY4MDczODM4*_ga_DG2DVWGCGW*czE3OTU1NjA5MzIkbzI0NyRnMSR0MTc5NTU2MDk1MSRqNDEkbDAkaDA.#Known_Issue_Details\" target=\"_blank\" rel=\"internal noopener nofollow noreferrer\">Known Issue Details</A></LI>\n   </UL>\n  </DIV>\n  <HR />\n  <DIV class=\"\">\n   <H2 id=\"toc-hId--679153155\">Security fixes</H2>\n   <P>As part of Cisco's ongoing commitment to proactive security and product quality, the MV&nbsp;engineering team conducted a comprehensive internal security review. This review resulted in one or more software-hardening releases that address multiple internally discovered vulnerabilities. In addition to this, this release includes fixes for issues documented on the following Cisco Notices.</P>\n   <UL>\n    <LI><A title=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r\" href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-emudhra-info-ScS22A1r\" target=\"_blank\" rel=\"external noopener nofollow noreferrer\">Cisco Informational for Emergency Distrust of eMudhra Root and Intermediate Certificate Authorities</A></LI>\n    <LI><A title=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH\" href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-hardening-meraki-os-drbEX9GH\" target=\"_blank\" rel=\"external noopener nofollow noreferrer\">Cisco Meraki Security Hardening Release: October 2026</A> [<STRONG>for second generation cameras, fixes for third generation cameras were included in&nbsp;MV 8.0 firmware]</STRONG></LI>\n   </UL>\n   <HR />\n  </DIV>\n  <DIV class=\"\">\n   <H2 id=\"toc-hId-1808359678\">Release summary</H2>\n   <P>This release includes 2&nbsp;documented known issues.&nbsp;</P>\n   <DIV class=\"\">\n    <H3 id=\"toc-hId--1796046144\">Known issues</H3>IssueIDConfirmed affected modelsConfirmed affected versions \n    <TABLE>\n     <TBODY>\n      <TR>\n       <TD><P>Restricted Bandwidth Mode may not reliably enable or disable</P></TD>\n       <TD><P><A title=\"MV 8.0.2 Release Notes\" href=\"https://documentation.meraki.com/IoT/MV_-_Smart_Cameras/Product_Information/Compatibility_and_Firmware/MV_8.0.2_Release_Notes?_gl=1*1eccmxb*_ga*MTAxMTg5MzEzNS4xNzY4MDczODM4*_ga_DG2DVWGCGW*czE3OTU1NjA5MzIkbzI0NyRnMSR0MTc5NTU2MDk1MSRqNDEkbDAkaDA.#MV-38078_-_Restricted_Bandwidth_Mode_may_not_reliably_enable_or_disable\" target=\"_blank\" rel=\"internal noopener nofollow noreferrer\">MV-38078</A></P></TD>\n       <TD><P>MV53X and MV73</P></TD>\n       <TD>\n        <UL>\n         <LI><P>MV 8.0</P></LI>\n         <LI><P>MV 8.0.2</P></LI>\n        </UL></TD>\n      </TR>\n      <TR>\n       <TD><P>HDR may make dewarped video appear zoomed in on MV93</P></TD>\n       <TD><P><A title=\"MV 8.0.2 Release Notes\" href=\"https://documentation.meraki.com/IoT/MV_-_Smart_Cameras/Product_Information/Compatibility_and_Firmware/MV_8.0.2_Release_Notes?_gl=1*1eccmxb*_ga*MTAxMTg5MzEzNS4xNzY4MDczODM4*_ga_DG2DVWGCGW*czE3OTU1NjA5MzIkbzI0NyRnMSR0MTc5NTU2MDk1MSRqNDEkbDAkaDA.#MV-40371_-_HDR_may_make_dewarped_video_appear_zoomed_in_on_MV93\" target=\"_blank\" rel=\"internal noopener nofollow noreferrer\">MV-40371</A></P></TD>\n       <TD><P>MV93</P></TD>\n       <TD>\n        <UL>\n         <LI><P>MV 8.0</P></LI>\n         <LI><P>MV 8.0.2</P></LI>\n        </UL></TD>\n      </TR>\n     </TBODY>\n    </TABLE>\n    <P>&nbsp;</P>\n    <HR />\n   </DIV>\n  </DIV>\n  <DIV class=\"\">\n   <H2 id=\"toc-hId--1806549248\">Known Issue Details</H2>\n   <DIV class=\"\">\n    <H3 id=\"toc-hId--1115987774\"><FONT color=\"#07182d\">MV-38078 - Restricted Bandwidth Mode may not reliably enable or disable Motion Analytics</FONT></H3>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--425426300\">Potential symptoms</H4>\n     <P>After Restricted Bandwidth Mode is enabled or disabled, motion analytics may not resume as expected. The camera may remain in the prior operating state, so motion events or recap images may not match the selected mode.</P>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--1002010164\">Conditions</H4>\n     <P>Intermittent failures were observed while changing Restricted Bandwidth Mode on MV53X and MV73&nbsp;cameras. Engineering testing shows approximately a 10% failure rate&nbsp;and the exact trigger is not fully characterized.&nbsp;</P>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId-1485502669\">Confirmed affected models</H4>\n     <P>MV53X, MV73</P>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--321951794\">Confirmed affected versions</H4>\n     <UL>\n      <LI><P><STRONG>MV 8.0</STRONG></P></LI>\n      <LI><P><STRONG>MV 8.0.2</STRONG></P></LI>\n     </UL>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--2129406257\">Potential workarounds</H4>\n     <P>No workaround is confirmed. Contact Meraki Support if motion analytics do not resume after changing Restricted Bandwidth Mode.</P>\n     <P>&nbsp;</P>\n    </DIV>\n   </DIV>\n   <DIV class=\"\">\n    <H3 id=\"toc-hId-229023857\"><FONT color=\"#07182d\">MV-40371 - HDR may make dewarped video appear zoomed in on MV93</FONT></H3>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--1449347887\">Potential symptoms</H4>\n     <P>After HDR is enabled on an MV93, dewarped video in Vision Portal and Dashboard may appear zoomed in and show less of the scene. Support testing indicates that the camera continues to capture the full field of view; the reported change is in how the video player displays the feed.</P>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId-1038164946\">Conditions</H4>\n     <P>The issue is confirmed on MV93 with HDR enabled on MV 8.0 and MV 8.0.2. Testing did not reproduce it on MV 7.3.2 or on the HDR-capable MV63. Both Vision Portal and Dashboard show the displayed zoom.</P>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--769289517\">Confirmed affected models</H4>\n     <P>MV93&nbsp;family</P>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId-1718223316\">Confirmed affected versions</H4>\n     <UL>\n      <LI><P><STRONG>MV 8.0</STRONG></P></LI>\n      <LI><P><STRONG>MV 8.0.2</STRONG></P></LI>\n     </UL>\n    </DIV>\n    <DIV class=\"\">\n     <H4 id=\"toc-hId--89231147\">Potential workarounds</H4>\n     <P>Disabling HDR for the MV93 camera will restore the standard FoV on both Vision Portal and Dashboard.</P>\n    </DIV>\n   </DIV>\n  </DIV>",
+  "verified": true,
+  "verify_note": null,
+  "fetched": "2026-11-25T15:33:49Z"
+}

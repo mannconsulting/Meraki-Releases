@@ -2799,6 +2799,29 @@
       "Notice"
     ]
   },
+  "MV/8.0.2": {
+    "family": "MV",
+    "version": "8.0.2",
+    "file": "MV/8.0.2.json",
+    "releaseTypes": [
+      "beta"
+    ],
+    "first_announced": "2026-11-24T21:00:25Z",
+    "last_announced": "2026-11-24T21:00:25Z",
+    "sections": [
+      "Notice",
+      "MV 8.0.2 Release Notes",
+      "Article contents",
+      "Security fixes",
+      "Release summary",
+      "Known issues",
+      "Potential symptoms",
+      "Conditions",
+      "Confirmed affected models",
+      "Confirmed affected versions",
+      "Potential workarounds"
+    ]
+  },
   "MX/16.16.6": {
     "family": "MX",
     "version": "16.16.6",
