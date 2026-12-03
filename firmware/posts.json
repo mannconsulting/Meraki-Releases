@@ -2464,5 +2464,12 @@
     "subject": "A new Beta MV Cameras firmware is now available",
     "post_time": "2026-11-24T21:00:25Z",
     "releaseType": "beta"
+  },
+  "5589662": {
+    "status": "captured",
+    "key": "MR/33.1.4",
+    "subject": "A new Beta MR Wireless firmware is now available",
+    "post_time": "2026-12-02T21:00:27Z",
+    "releaseType": "beta"
   }
 }

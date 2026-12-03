@@ -1427,6 +1427,24 @@
       "Known issues"
     ]
   },
+  "MR/33.1.4": {
+    "family": "MR",
+    "version": "33.1.4",
+    "file": "MR/33.1.4.json",
+    "releaseTypes": [
+      "beta"
+    ],
+    "first_announced": "2026-12-02T21:00:27Z",
+    "last_announced": "2026-12-02T21:00:27Z",
+    "sections": [
+      "preamble",
+      "Article Contents",
+      "Security fixes",
+      "Release summary",
+      "Fixed issues",
+      "Known issues"
+    ]
+  },
   "MS/15.17": {
     "family": "MS",
     "version": "15.17",

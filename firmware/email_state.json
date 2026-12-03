@@ -24,7 +24,9 @@
     "manual-MV-8.0.1-20261119": "2026-11-19T18:08:25Z",
     "1a20f5c41091e70d": "2026-11-24T21:00:25Z",
     "1a20fc9af1319e2a": "2026-11-24T22:59:58Z",
-    "1a211e38fecfdb63": "2026-11-25T08:47:27Z"
+    "1a211e38fecfdb63": "2026-11-25T08:47:27Z",
+    "1a2388f220ae417e": "2026-12-02T21:00:27Z",
+    "1a238bbdf1ce1de3": "2026-12-02T21:49:22Z"
   },
   "announcements": [
     {
@@ -106,6 +108,16 @@
       "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mv-cameras-firmware-is-now-available/ba-p/5588664",
       "family": "MV",
       "version": "8.0.2"
+    },
+    {
+      "post_id": "5589662",
+      "slug": "a-new-beta-mr-wireless-firmware-is-now-available",
+      "releaseType": "beta",
+      "announced": "2026-12-02T21:00:27Z",
+      "post_subject": "A new Beta MR Wireless firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/ba-p/5589662",
+      "family": "MR",
+      "version": "33.1.4"
     }
   ]
 }

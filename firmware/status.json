@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-25T15:33:49Z",
-  "last_email_date": "2026-11-25T08:47:27Z",
-  "versions_indexed": 217,
+  "updated": "2026-12-03T15:33:23Z",
+  "last_email_date": "2026-12-02T21:49:22Z",
+  "versions_indexed": 218,
   "pending": [],
   "recent": [
     {
@@ -206,6 +206,25 @@
         "Confirmed affected models",
         "Confirmed affected versions",
         "Potential workarounds"
+      ],
+      "no_announcement": false,
+      "verified": true,
+      "verify_note": null
+    },
+    {
+      "event": "captured",
+      "key": "MR/33.1.4",
+      "releaseType": "beta",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/bc-p/5589665#M646",
+      "email_date": "2026-12-02T21:49:22Z",
+      "ingested": "2026-12-03T15:33:23Z",
+      "sections": [
+        "preamble",
+        "Article Contents",
+        "Security fixes",
+        "Release summary",
+        "Fixed issues",
+        "Known issues"
       ],
       "no_announcement": false,
       "verified": true,
