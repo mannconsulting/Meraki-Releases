@@ -1,0 +1,607 @@
+id: 1a238bbdf1ce1de3
+date: 2026-12-02T21:49:22Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/bc-p/5589665#M646
+subject: Re: A new Beta MR Wireless firmware is now available
+author: CMR
+--- text ---
+MR 33.1.4 Release Notes Last updated Dec 2, 2026Table of contents Article Contents Security fixes Release summary MR Access Point Fixed issues Known issues Campus Gateway Fixed issues MR Access Point Fixed Issue Details MR-84271 — Invalid Air Marshal signal readings Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-99710 — Local authentication fails during OCSP validation Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-96919 — MR36 uplink stays down after abrupt power loss Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-99882 — Intermittent 5 GHz latency and packet loss Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-104489 — CW9171I stays on its previous firmware Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-98285 — MR28 and MR78 negotiate an unsupported link speed Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-107168 — Client Balancing disrupts the management VLAN Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-104909 — 5 GHz latency and packet loss on a DFS channel Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-103731 — Rejected clients receive the wrong VLAN Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-103275 — Empty CDP device ID during setup Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-100495 — APs send updates with Client Balancing disabled Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-100249 — Connectivity loss when roaming between AP radios Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-97027 — 5 GHz disconnects after an AFC refresh Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-89089 — Truncated frames in AP wireless captures Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-93209 — Incorrect QoS frame addressing on Wi-Fi 7 APs Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-97525 — CW9163E reboots in UK site survey mode Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-90506 — Unexpected Wi-Fi 6 and Wi-Fi 6E AP reboots Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-86063 — Unexpected Wi-Fi 6 AP reboots Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-88886 — Unexpected Wi-Fi 6E AP reboots Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-99960 — CW9176I reboots after PoE allocation changes Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-101457 — CW9178I reboots during a firmware upgrade Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-106776 — Reboots with non-ASCII OWE transition SSID names Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-101697 — Unexpected CW9172I reboots Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-93211 — Unexpected MR44, CW9162I, and CW9172I reboots Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR-86484 — Unexpected MR44, CW9172I, and CW9176I reboots Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions MR Access Point Known Issue Details MR-100515 — CW9164I and CW9166I stop responding to SNMPv3 Potential symptoms Conditions Confirmed affected models Confirmed affected versions Potential workarounds MR-101261 — CW9178I packet loss during LACP failover Potential symptoms Conditions Confirmed affected models Confirmed affected versions Potential workarounds Campus Gateway Fixed Issue Details MR-99472 — Campus Gateway failover after abrupt power loss Potential symptoms Conditions Resolution Workarounds Confirmed affected models Confirmed affected versions Use these release notes to evaluate an upgrade to MR 33.1.4 or troubleshoot a deployment with MR access points (APs) or Campus Gateway. Article Contents MR Access Point MR Access Point Fixed Issue Details MR Access Point Known Issue Details Security fixes As part of Cisco's ongoing commitment to proactive security and product quality, the MR engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities. Release summary This lists 25 MR access point fixes, two MR access point known issues, and one Campus Gateway fix. MR Access Point Fixed issuesIssue ID Confirmed affected models Confirmed affected versions Air Marshal may display invalid signal values around 255 dB for neighboring service set identifiers (SSIDs) MR-84271 MR36, MR44, MR46, MR46E, MR56, MR76, MR86 31.1.8 32.1.6 32.2.4 Certificate-based local authentication may fail when Online Certificate Status Protocol (OCSP) responses omit the signer certificate MR-99710 CW9166I, CW9178I 32.2.4 MR36 uplink may remain unavailable after an ungraceful power cycle MR-96919 MR36 32.1.4 to 32.1.7 32.2.1 to 32.2.4 33.1.1 to 33.1.3 Clients may experience latency spikes and packet loss on 5 GHz MR-99882 MR44, MR46, MR56, CW9164I, CW9166I 32.2.4 to 32.2.5 33.1.3 CW9171I APs may remain on their current firmware after a scheduled upgrade MR-104489 CW9171I 32.1.7 APs with a 1 Gbps Ethernet interface may negotiate a 2.5 Gbps link MR-98285 MR28, MR78 32.1.6 32.2.4 Client Balancing channel announcements may interrupt the AP management virtual LAN (VLAN) MR-107168 MR36H 32.2.5, 32.2.5.1 Clients may experience severe 5 GHz latency and packet loss on a Dynamic Frequency Selection (DFS) channel MR-104909 MR46, CW9176I 31.1.8 32.1.7 32.2.5 MAC-based authentication may assign rejected clients to the wrong VLAN MR-103731 MR56, CW9178I 32.2.4 33.1.3 Wi-Fi 7 APs may advertise an empty Cisco Discovery Protocol (CDP) device ID during initial setup MR-103275 CW9178I 32.2.4 APs may send Client Balancing updates when Client Balancing is disabled MR-100495 CW9162I, CW9176D1 32.1.6 32.2.4 to 32.2.5, 32.2.5.1 MAC authentication clients may lose connectivity after roaming between radios on the same AP MR-100249 MR56, CW9178I 32.2.4 to 32.2.5, 32.2.5.1 CW9178I clients may disconnect from 5 GHz after an Automated Frequency Coordination (AFC) refresh MR-97027 CW9178I 32.2.3 33.1.2 Some received data frames may be truncated in AP wireless captures MR-89089 CW9178I 31.1.8 32.1.6, 32.1.7 Wi-Fi 7 APs may send client-bound quality of service (QoS) data frames with both the To DS and From DS bits set MR-93209 CW9172I, CW9176I 31.1.8 32.1.6 32.2.3 to 32.2.5, 32.2.5.1 CW9163E may repeatedly reboot in site survey mode in the UK regulatory domain MR-97525 CW9163E 32.1.7 32.2.4 33.1.1 to 33.1.3 Wi-Fi 6 and Wi-Fi 6E APs may experience an unexpected reboot MR-90506 MR44, MR46E, MR57, MR86, CW9166D1, CW9166I 32.1.4 to 32.1.7 32.2.3 to 32.2.4 33.1.1 to 33.1.3 Wi-Fi 6 APs may experience an unexpected reboot MR-86063 MR36, MR36H, MR44, MR46, MR46E, MR56, MR76, MR86 32.1.6 32.2.2 to 32.2.4 33.1.1, 33.1.2 Wi-Fi 6E APs may experience an unexpected reboot MR-88886 CW9166I, MR57 32.1.6, 32.1.7 CW9176I APs may experience an unexpected reboot after Power over Ethernet (PoE) allocation changes MR-99960 CW9176I 32.2.4 33.1.1 to 33.1.3 CW9178I APs may experience an unexpected reboot during firmware upgrade MR-101457 CW9178I 31.1.8 32.2.4 APs may repeatedly reboot when an Opportunistic Wireless Encryption (OWE) Transition Mode SSID uses a non-ASCII name MR-106776 MR46, CW9166I 30.7.3 31.1.8 32.1.6 32.2.5.1 33.1.3 CW9172I APs may experience an unexpected reboot MR-101697 CW9172I 32.2.4 to 32.2.5, 32.2.5.1 MR44, CW9162I, and CW9172I APs may experience an unexpected reboot MR-93211 MR44, CW9162I, CW9172I 32.1.5 to 32.1.7 32.2.1 to 32.2.5, 32.2.5.1 MR44, CW9172I, and CW9176I APs may experience an unexpected reboot MR-86484 MR44, CW9172I, CW9176I 32.1.6, 32.1.7 32.2.3 to 32.2.5, 32.2.5.1 Known issuesIssue ID Confirmed affected models Confirmed affected versions CW9164I and CW9166I APs may stop responding to Simple Network Management Protocol version 3 (SNMPv3) requests MR-100515 CW9164I, CW9166I 32.2.1 to 32.2.5, 32.2.5.1 33.1.1 to 33.1.4 CW9178I clients may experience several seconds of packet loss during Link Aggregation Control Protocol (LACP) uplink failover MR-101261 CW9178I 32.1.6, 32.1.7 32.2.1 to 32.2.5, 32.2.5.1
+
+--- html ---
+
+  <DIV class="">
+   <SPAN>MR 33.1.4 Release Notes</SPAN>
+  </DIV>
+  <P>Last updated <SPAN class="">Dec 2, 2026</SPAN>Table of contents</P>
+  <OL>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Article_Contents" target="_blank" rel="internal noopener nofollow noreferrer">Article Contents</A></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Security_fixes" target="_blank" rel="internal noopener nofollow noreferrer">Security fixes</A></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Release_summary" target="_blank" rel="internal noopener nofollow noreferrer">Release summary</A></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR_Access_Point" target="_blank" rel="internal noopener nofollow noreferrer">MR Access Point</A>
+    <OL>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Fixed_issues" target="_blank" rel="internal noopener nofollow noreferrer">Fixed issues</A></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Known_issues" target="_blank" rel="internal noopener nofollow noreferrer">Known issues</A></LI>
+    </OL></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Campus_Gateway" target="_blank" rel="internal noopener nofollow noreferrer">Campus Gateway</A>
+    <OL>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Fixed_issues_2" target="_blank" rel="internal noopener nofollow noreferrer">Fixed issues</A></LI>
+    </OL></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR_Access_Point_Fixed_Issue_Details" target="_blank" rel="internal noopener nofollow noreferrer">MR Access Point Fixed Issue Details</A>
+    <OL>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-84271_.E2.80.94_Invalid_Air_Marshal_signal_readings" target="_blank" rel="internal noopener nofollow noreferrer">MR-84271 — Invalid Air Marshal signal readings</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-99710_.E2.80.94_Local_authentication_fails_during_OCSP_validation" target="_blank" rel="internal noopener nofollow noreferrer">MR-99710 — Local authentication fails during OCSP validation</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_2" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_2" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_2" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_2" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_2" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_2" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-96919_.E2.80.94_MR36_uplink_stays_down_after_abrupt_power_loss" target="_blank" rel="internal noopener nofollow noreferrer">MR-96919 — MR36 uplink stays down after abrupt power loss</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_3" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_3" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_3" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_3" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_3" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_3" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-99882_.E2.80.94_Intermittent_5_GHz_latency_and_packet_loss" target="_blank" rel="internal noopener nofollow noreferrer">MR-99882 — Intermittent 5 GHz latency and packet loss</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_4" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_4" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_4" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_4" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_4" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_4" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-104489_.E2.80.94_CW9171I_stays_on_its_previous_firmware" target="_blank" rel="internal noopener nofollow noreferrer">MR-104489 — CW9171I stays on its previous firmware</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_5" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_5" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_5" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_5" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_5" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_5" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-98285_.E2.80.94_MR28_and_MR78_negotiate_an_unsupported_link_speed" target="_blank" rel="internal noopener nofollow noreferrer">MR-98285 — MR28 and MR78 negotiate an unsupported link speed</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_6" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_6" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_6" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_6" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_6" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_6" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-107168_.E2.80.94_Client_Balancing_disrupts_the_management_VLAN" target="_blank" rel="internal noopener nofollow noreferrer">MR-107168 — Client Balancing disrupts the management VLAN</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_7" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_7" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_7" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_7" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_7" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_7" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-104909_.E2.80.94_5_GHz_latency_and_packet_loss_on_a_DFS_channel" target="_blank" rel="internal noopener nofollow noreferrer">MR-104909 — 5 GHz latency and packet loss on a DFS channel</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_8" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_8" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_8" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_8" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_8" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_8" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-103731_.E2.80.94_Rejected_clients_receive_the_wrong_VLAN" target="_blank" rel="internal noopener nofollow noreferrer">MR-103731 — Rejected clients receive the wrong VLAN</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_9" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_9" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_9" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_9" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_9" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_9" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-103275_.E2.80.94_Empty_CDP_device_ID_during_setup" target="_blank" rel="internal noopener nofollow noreferrer">MR-103275 — Empty CDP device ID during setup</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_10" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_10" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_10" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_10" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_10" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_10" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-100495_.E2.80.94_APs_send_updates_with_Client_Balancing_disabled" target="_blank" rel="internal noopener nofollow noreferrer">MR-100495 — APs send updates with Client Balancing disabled</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_11" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_11" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_11" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_11" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_11" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_11" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-100249_.E2.80.94_Connectivity_loss_when_roaming_between_AP_radios" target="_blank" rel="internal noopener nofollow noreferrer">MR-100249 — Connectivity loss when roaming between AP radios</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_12" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_12" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_12" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_12" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_12" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_12" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-97027_.E2.80.94_5_GHz_disconnects_after_an_AFC_refresh" target="_blank" rel="internal noopener nofollow noreferrer">MR-97027 — 5 GHz disconnects after an AFC refresh</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_13" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_13" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_13" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_13" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_13" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_13" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-89089_.E2.80.94_Truncated_frames_in_AP_wireless_captures" target="_blank" rel="internal noopener nofollow noreferrer">MR-89089 — Truncated frames in AP wireless captures</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_14" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_14" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_14" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_14" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_14" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_14" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-93209_.E2.80.94_Incorrect_QoS_frame_addressing_on_Wi-Fi_7_APs" target="_blank" rel="internal noopener nofollow noreferrer">MR-93209 — Incorrect QoS frame addressing on Wi-Fi 7 APs</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_15" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_15" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_15" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_15" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_15" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_15" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-97525_.E2.80.94_CW9163E_reboots_in_UK_site_survey_mode" target="_blank" rel="internal noopener nofollow noreferrer">MR-97525 — CW9163E reboots in UK site survey mode</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_16" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_16" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_16" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_16" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_16" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_16" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-90506_.E2.80.94_Unexpected_Wi-Fi_6_and_Wi-Fi_6E_AP_reboots" target="_blank" rel="internal noopener nofollow noreferrer">MR-90506 — Unexpected Wi-Fi 6 and Wi-Fi 6E AP reboots</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_17" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_17" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_17" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_17" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_17" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_17" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-86063_.E2.80.94_Unexpected_Wi-Fi_6_AP_reboots" target="_blank" rel="internal noopener nofollow noreferrer">MR-86063 — Unexpected Wi-Fi 6 AP reboots</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_18" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_18" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_18" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_18" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_18" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_18" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-88886_.E2.80.94_Unexpected_Wi-Fi_6E_AP_reboots" target="_blank" rel="internal noopener nofollow noreferrer">MR-88886 — Unexpected Wi-Fi 6E AP reboots</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_19" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_19" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_19" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_19" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_19" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_19" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-99960_.E2.80.94_CW9176I_reboots_after_PoE_allocation_changes" target="_blank" rel="internal noopener nofollow noreferrer">MR-99960 — CW9176I reboots after PoE allocation changes</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_20" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_20" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_20" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_20" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_20" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_20" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-101457_.E2.80.94_CW9178I_reboots_during_a_firmware_upgrade" target="_blank" rel="internal noopener nofollow noreferrer">MR-101457 — CW9178I reboots during a firmware upgrade</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_21" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_21" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_21" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_21" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_21" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_21" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-106776_.E2.80.94_Reboots_with_non-ASCII_OWE_transition_SSID_names" target="_blank" rel="internal noopener nofollow noreferrer">MR-106776 — Reboots with non-ASCII OWE transition SSID names</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_22" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_22" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_22" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_22" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_22" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_22" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-101697_.E2.80.94_Unexpected_CW9172I_reboots" target="_blank" rel="internal noopener nofollow noreferrer">MR-101697 — Unexpected CW9172I reboots</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_23" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_23" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_23" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_23" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_23" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_23" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-93211_.E2.80.94_Unexpected_MR44.2C_CW9162I.2C_and_CW9172I_reboots" target="_blank" rel="internal noopener nofollow noreferrer">MR-93211 — Unexpected MR44, CW9162I, and CW9172I reboots</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_24" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_24" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_24" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_24" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_24" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_24" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-86484_.E2.80.94_Unexpected_MR44.2C_CW9172I.2C_and_CW9176I_reboots" target="_blank" rel="internal noopener nofollow noreferrer">MR-86484 — Unexpected MR44, CW9172I, and CW9176I reboots</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_25" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_25" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_25" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_25" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_25" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_25" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+    </OL></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR_Access_Point_Known_Issue_Details" target="_blank" rel="internal noopener nofollow noreferrer">MR Access Point Known Issue Details</A>
+    <OL>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-100515_.E2.80.94_CW9164I_and_CW9166I_stop_responding_to_SNMPv3" target="_blank" rel="internal noopener nofollow noreferrer">MR-100515 — CW9164I and CW9166I stop responding to SNMPv3</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_26" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_26" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_26" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_26" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_workarounds" target="_blank" rel="internal noopener nofollow noreferrer">Potential workarounds</A></LI>
+      </OL></LI>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-101261_.E2.80.94_CW9178I_packet_loss_during_LACP_failover" target="_blank" rel="internal noopener nofollow noreferrer">MR-101261 — CW9178I packet loss during LACP failover</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_27" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_27" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_27" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_27" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_workarounds_2" target="_blank" rel="internal noopener nofollow noreferrer">Potential workarounds</A></LI>
+      </OL></LI>
+    </OL></LI>
+   <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Campus_Gateway_Fixed_Issue_Details" target="_blank" rel="internal noopener nofollow noreferrer">Campus Gateway Fixed Issue Details</A>
+    <OL>
+     <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#MR-99472_.E2.80.94_Campus_Gateway_failover_after_abrupt_power_loss" target="_blank" rel="internal noopener nofollow noreferrer">MR-99472 — Campus Gateway failover after abrupt power loss</A>
+      <OL>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Potential_symptoms_28" target="_blank" rel="internal noopener nofollow noreferrer">Potential symptoms</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Conditions_28" target="_blank" rel="internal noopener nofollow noreferrer">Conditions</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Resolution_26" target="_blank" rel="internal noopener nofollow noreferrer">Resolution</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Workarounds_26" target="_blank" rel="internal noopener nofollow noreferrer">Workarounds</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_models_28" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected models</A></LI>
+       <LI><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#Confirmed_affected_versions_28" target="_blank" rel="internal noopener nofollow noreferrer">Confirmed affected versions</A></LI>
+      </OL></LI>
+    </OL></LI>
+  </OL>
+  <P>Use these release notes to evaluate an upgrade to MR 33.1.4 or troubleshoot a deployment with MR access points (APs) or Campus Gateway.</P>
+  <DIV class="">
+   <H2 id="toc-hId--2039240108">Article Contents</H2>
+   <UL>
+    <LI><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-access-point" target="_blank" rel="internal noopener nofollow noreferrer">MR Access Point</A></P>
+     <UL>
+      <LI><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-access-point-fixed-details" target="_blank" rel="internal noopener nofollow noreferrer">MR Access Point Fixed Issue Details</A></P></LI>
+      <LI><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-access-point-known-details" target="_blank" rel="internal noopener nofollow noreferrer">MR Access Point Known Issue Details</A></P></LI>
+     </UL></LI>
+   </UL>
+  </DIV>
+  <DIV class="">
+   <H2 id="toc-hId-448272725">Security fixes</H2>
+   <P>As part of Cisco's ongoing commitment to proactive security and product quality, the MR engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities.</P>
+   <HR />
+  </DIV>
+  <DIV class="">
+   <H2 id="toc-hId--1359181738">Release summary</H2>
+   <P>This lists 25 MR access point fixes, two MR access point known issues, and one Campus Gateway fix.</P>
+  </DIV>
+  <DIV class="">
+   <H2 id="toc-hId-1128331095">MR Access Point</H2>
+   <DIV class="">
+    <H3 id="toc-hId-1818892569">Fixed issues</H3>
+    <STRONG>Issue</STRONG>
+    <STRONG>ID</STRONG>
+    <STRONG>Confirmed affected models</STRONG>
+    <STRONG>Confirmed affected versions</STRONG> 
+    <TABLE>
+     <TBODY>
+      <TR>
+       <TD><P>Air Marshal may display invalid signal values around 255 dB for neighboring service set identifiers (SSIDs)</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-84271" target="_blank" rel="internal noopener nofollow noreferrer">MR-84271</A></P></TD>
+       <TD><P>MR36, MR44, MR46, MR46E, MR56, MR76, MR86</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Certificate-based local authentication may fail when Online Certificate Status Protocol (OCSP) responses omit the signer certificate</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-99710" target="_blank" rel="internal noopener nofollow noreferrer">MR-99710</A></P></TD>
+       <TD><P>CW9166I, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR36 uplink may remain unavailable after an ungraceful power cycle</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-96919" target="_blank" rel="internal noopener nofollow noreferrer">MR-96919</A></P></TD>
+       <TD><P>MR36</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.4 to 32.1.7</P></LI>
+         <LI><P>32.2.1 to 32.2.4</P></LI>
+         <LI><P>33.1.1 to 33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Clients may experience latency spikes and packet loss on 5 GHz</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-99882" target="_blank" rel="internal noopener nofollow noreferrer">MR-99882</A></P></TD>
+       <TD><P>MR44, MR46, MR56, CW9164I, CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4 to 32.2.5</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9171I APs may remain on their current firmware after a scheduled upgrade</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-104489" target="_blank" rel="internal noopener nofollow noreferrer">MR-104489</A></P></TD>
+       <TD><P>CW9171I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.7</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs with a 1 Gbps Ethernet interface may negotiate a 2.5 Gbps link</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-98285" target="_blank" rel="internal noopener nofollow noreferrer">MR-98285</A></P></TD>
+       <TD><P>MR28, MR78</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Client Balancing channel announcements may interrupt the AP management virtual LAN (VLAN)</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-107168" target="_blank" rel="internal noopener nofollow noreferrer">MR-107168</A></P></TD>
+       <TD><P>MR36H</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Clients may experience severe 5 GHz latency and packet loss on a Dynamic Frequency Selection (DFS) channel</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-104909" target="_blank" rel="internal noopener nofollow noreferrer">MR-104909</A></P></TD>
+       <TD><P>MR46, CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.7</P></LI>
+         <LI><P>32.2.5</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MAC-based authentication may assign rejected clients to the wrong VLAN</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-103731" target="_blank" rel="internal noopener nofollow noreferrer">MR-103731</A></P></TD>
+       <TD><P>MR56, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 7 APs may advertise an empty Cisco Discovery Protocol (CDP) device ID during initial setup</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-103275" target="_blank" rel="internal noopener nofollow noreferrer">MR-103275</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs may send Client Balancing updates when Client Balancing is disabled</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-100495" target="_blank" rel="internal noopener nofollow noreferrer">MR-100495</A></P></TD>
+       <TD><P>CW9162I, CW9176D1</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.4 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MAC authentication clients may lose connectivity after roaming between radios on the same AP</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-100249" target="_blank" rel="internal noopener nofollow noreferrer">MR-100249</A></P></TD>
+       <TD><P>MR56, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9178I clients may disconnect from 5 GHz after an Automated Frequency Coordination (AFC) refresh</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-97027" target="_blank" rel="internal noopener nofollow noreferrer">MR-97027</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.3</P></LI>
+         <LI><P>33.1.2</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Some received data frames may be truncated in AP wireless captures</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-89089" target="_blank" rel="internal noopener nofollow noreferrer">MR-89089</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 7 APs may send client-bound quality of service (QoS) data frames with both the To DS and From DS bits set</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-93209" target="_blank" rel="internal noopener nofollow noreferrer">MR-93209</A></P></TD>
+       <TD><P>CW9172I, CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.3 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9163E may repeatedly reboot in site survey mode in the UK regulatory domain</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-97525" target="_blank" rel="internal noopener nofollow noreferrer">MR-97525</A></P></TD>
+       <TD><P>CW9163E</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.7</P></LI>
+         <LI><P>32.2.4</P></LI>
+         <LI><P>33.1.1 to 33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 6 and Wi-Fi 6E APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-90506" target="_blank" rel="internal noopener nofollow noreferrer">MR-90506</A></P></TD>
+       <TD><P>MR44, MR46E, MR57, MR86, CW9166D1, CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.4 to 32.1.7</P></LI>
+         <LI><P>32.2.3 to 32.2.4</P></LI>
+         <LI><P>33.1.1 to 33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 6 APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-86063" target="_blank" rel="internal noopener nofollow noreferrer">MR-86063</A></P></TD>
+       <TD><P>MR36, MR36H, MR44, MR46, MR46E, MR56, MR76, MR86</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.2 to 32.2.4</P></LI>
+         <LI><P>33.1.1, 33.1.2</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 6E APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-88886" target="_blank" rel="internal noopener nofollow noreferrer">MR-88886</A></P></TD>
+       <TD><P>CW9166I, MR57</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9176I APs may experience an unexpected reboot after Power over Ethernet (PoE) allocation changes</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-99960" target="_blank" rel="internal noopener nofollow noreferrer">MR-99960</A></P></TD>
+       <TD><P>CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+         <LI><P>33.1.1 to 33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9178I APs may experience an unexpected reboot during firmware upgrade</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-101457" target="_blank" rel="internal noopener nofollow noreferrer">MR-101457</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs may repeatedly reboot when an Opportunistic Wireless Encryption (OWE) Transition Mode SSID uses a non-ASCII name</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-106776" target="_blank" rel="internal noopener nofollow noreferrer">MR-106776</A></P></TD>
+       <TD><P>MR46, CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>30.7.3</P></LI>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.5.1</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9172I APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-101697" target="_blank" rel="internal noopener nofollow noreferrer">MR-101697</A></P></TD>
+       <TD><P>CW9172I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR44, CW9162I, and CW9172I APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-93211" target="_blank" rel="internal noopener nofollow noreferrer">MR-93211</A></P></TD>
+       <TD><P>MR44, CW9162I, CW9172I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.5 to 32.1.7</P></LI>
+         <LI><P>32.2.1 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR44, CW9172I, and CW9176I APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-86484" target="_blank" rel="internal noopener nofollow noreferrer">MR-86484</A></P></TD>
+       <TD><P>MR44, CW9172I, CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+         <LI><P>32.2.3 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+     </TBODY>
+    </TABLE>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-11438106">Known issues</H3>
+    <STRONG>Issue</STRONG>
+    <STRONG>ID</STRONG>
+    <STRONG>Confirmed affected models</STRONG>
+    <STRONG>Confirmed affected versions</STRONG> 
+    <TABLE>
+     <TBODY>
+      <TR>
+       <TD><P>CW9164I and CW9166I APs may stop responding to Simple Network Management Protocol version 3 (SNMPv3) requests</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-100515" target="_blank" rel="internal noopener nofollow noreferrer">MR-100515</A></P></TD>
+       <TD><P>CW9164I, CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.1 to 32.2.5, 32.2.5.1</P></LI>
+         <LI><P>33.1.1 to 33.1.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9178I clients may experience several seconds of packet loss during Link Aggregation Control Protocol (LACP) uplink failover</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_33.1.4_Release_Notes#mr-101261" target="_blank" rel="internal noopener nofollow noreferrer">MR-101261</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+         <LI><P>32.2.1 to 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+     </TBODY>
+    </TABLE>
+   </DIV>
+  </DIV>
+ 
+

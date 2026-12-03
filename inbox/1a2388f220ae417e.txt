@@ -1,0 +1,7 @@
+id: 1a2388f220ae417e
+date: 2026-12-02T21:00:27Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/ba-p/5589662
+subject: A new Beta MR Wireless firmware is now available
+author: FirmwareBot
+--- text ---
+A new Beta MR Wireless firmware version is available. Firmware MR 33.1.4 was released on 2026-12-02 and has been in this firmware category since 2026-12-02 UTC.
