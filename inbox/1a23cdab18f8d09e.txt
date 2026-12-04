@@ -1,0 +1,7 @@
+id: 1a23cdab18f8d09e
+date: 2026-12-03T17:00:28Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-cs-switch-firmware-is-now-available/ba-p/5589766
+subject: A new Generally Available CS Switch firmware is now available
+author: FirmwareBot
+--- text ---
+A new Generally Available CS Switch firmware version is available. Firmware IOS XE 26.1.3 was released on 2026-12-03 and has been in this firmware category since 2026-12-03 UTC.
