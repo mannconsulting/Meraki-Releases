@@ -2471,5 +2471,12 @@
     "subject": "A new Beta MR Wireless firmware is now available",
     "post_time": "2026-12-02T21:00:27Z",
     "releaseType": "beta"
+  },
+  "5589766": {
+    "status": "captured",
+    "key": "CS/26.1.3",
+    "subject": "A new Generally Available CS Switch firmware is now available",
+    "post_time": "2026-12-03T17:00:28Z",
+    "releaseType": "Generally Available"
   }
 }

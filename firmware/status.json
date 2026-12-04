@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T15:33:23Z",
-  "last_email_date": "2026-12-02T21:49:22Z",
-  "versions_indexed": 218,
+  "updated": "2026-12-04T15:30:10Z",
+  "last_email_date": "2026-12-03T21:31:53Z",
+  "versions_indexed": 219,
   "pending": [],
   "recent": [
     {
@@ -225,6 +225,27 @@
         "Release summary",
         "Fixed issues",
         "Known issues"
+      ],
+      "no_announcement": false,
+      "verified": true,
+      "verify_note": null
+    },
+    {
+      "event": "captured",
+      "key": "CS/26.1.3",
+      "releaseType": "Generally Available",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-cs-switch-firmware-is-now-available/bc-p/5589792#M648",
+      "email_date": "2026-12-03T21:31:53Z",
+      "ingested": "2026-12-04T15:30:10Z",
+      "sections": [
+        "Release highlights for 26.1.3",
+        "Release highlights for 26.1.x",
+        "Before you upgrade or migrate to ios xe: key considerations",
+        "Behavior changes in 26.1.3",
+        "Open caveats in 26.1.3",
+        "Resolved caveats in 26.1.3",
+        "Licensing",
+        "Supported models"
       ],
       "no_announcement": false,
       "verified": true,
