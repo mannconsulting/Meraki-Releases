@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T15:30:10Z",
-  "last_email_date": "2026-12-03T21:31:53Z",
+  "updated": "2026-12-11T15:32:28Z",
+  "last_email_date": "2026-12-10T18:37:12Z",
   "versions_indexed": 219,
   "pending": [],
   "recent": [
@@ -250,6 +250,14 @@
       "no_announcement": false,
       "verified": true,
       "verify_note": null
+    },
+    {
+      "event": "reannounced",
+      "key": "MV/8.0.2",
+      "releaseType": "Recommended Release",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mv-cameras-firmware-is-now-available/ba-p/5590524",
+      "email_date": "2026-12-10T17:00:24Z",
+      "ingested": "2026-12-11T15:32:28Z"
     }
   ]
 }

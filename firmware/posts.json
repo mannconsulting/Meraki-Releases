@@ -2478,5 +2478,12 @@
     "subject": "A new Generally Available CS Switch firmware is now available",
     "post_time": "2026-12-03T17:00:28Z",
     "releaseType": "Generally Available"
+  },
+  "5590524": {
+    "status": "captured",
+    "key": "MV/8.0.2",
+    "subject": "A new Recommended Release MV Cameras firmware is now available",
+    "post_time": "2026-12-10T17:00:24Z",
+    "releaseType": "Recommended Release"
   }
 }

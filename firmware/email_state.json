@@ -28,7 +28,9 @@
     "1a2388f220ae417e": "2026-12-02T21:00:27Z",
     "1a238bbdf1ce1de3": "2026-12-02T21:49:22Z",
     "1a23cdab18f8d09e": "2026-12-03T17:00:28Z",
-    "1a23dd237a04955c": "2026-12-03T21:31:53Z"
+    "1a23dd237a04955c": "2026-12-03T21:31:53Z",
+    "1a260e62cae27898": "2026-12-10T17:00:24Z",
+    "1a2613eda74b1d21": "2026-12-10T18:37:12Z"
   },
   "announcements": [
     {
@@ -130,6 +132,16 @@
       "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-cs-switch-firmware-is-now-available/ba-p/5589766",
       "family": "CS",
       "version": "26.1.3"
+    },
+    {
+      "post_id": "5590524",
+      "slug": "a-new-recommended-release-mv-cameras-firmware-is-now-available",
+      "releaseType": "Recommended Release",
+      "announced": "2026-12-10T17:00:24Z",
+      "post_subject": "A new Recommended Release MV Cameras firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mv-cameras-firmware-is-now-available/ba-p/5590524",
+      "family": "MV",
+      "version": "8.0.2"
     }
   ]
 }

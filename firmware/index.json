@@ -2842,10 +2842,11 @@
     "version": "8.0.2",
     "file": "MV/8.0.2.json",
     "releaseTypes": [
+      "Recommended Release",
       "beta"
     ],
     "first_announced": "2026-11-24T21:00:25Z",
-    "last_announced": "2026-11-24T21:00:25Z",
+    "last_announced": "2026-12-10T17:00:24Z",
     "sections": [
       "Notice",
       "MV 8.0.2 Release Notes",
