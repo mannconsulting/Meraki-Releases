@@ -1,0 +1,8 @@
+id: 1a260e62cae27898
+date: 2026-12-10T17:00:24Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mv-cameras-firmware-is-now-available/ba-p/5590524
+subject: A new Recommended Release MV Cameras firmware is now available
+author: FirmwareBot
+--- text ---
+A new Recommended Release MV Cameras firmware version is available. Firmware MV 8.0.2 was released on 2026-12-10 and has been in this firmware category since 2026-12-10 UTC.
+
