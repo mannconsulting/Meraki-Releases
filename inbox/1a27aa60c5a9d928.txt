@@ -1,0 +1,8 @@
+id: 1a27aa60c5a9d928
+date: 2026-12-15T17:00:24Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mg-wireless-wan-firmware-is-now/ba-p/5591148
+subject: A new Recommended Release MG Wireless WAN firmware is now available
+author: FirmwareBot
+--- text ---
+A new Recommended Release MG Wireless WAN firmware version is available. Firmware MG 26.1.5 was released on 2026-12-15 and has been in this firmware category since 2026-12-15 UTC.
+

@@ -1,0 +1,37 @@
+id: 1a27f2fe6af8ba75
+date: 2026-12-16T14:09:29Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-mg-wireless-wan-firmware-is-now/bc-p/5591371#M658
+subject: Re: A new Generally Available MG Wireless WAN firmware is now availabl
+author: mloraditch
+--- text ---
+Cellular gateways software versions MG 26.2.3 changelog   Executive summary This MG 26.2 update restores the Local Status Page band-selection reset on supported MG51 and MG52 devices and improves 5G standalone signal reporting on MG52E. HTTP traffic with certain headers is less likely to encounter an unexpected TCP reset. Bug fixes - general fixes As part of Cisco's ongoing commitment to proactive security and product quality, the MG engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities. Reduced unexpected TCP connection resets when MG processed certain HTTP headers. (MX-54535) Added automatic APN configuration for Digicel Aruba SIMs. (MG-7393) Updated automatic APN configuration for select EE SIMs. (MG-7394) Bug fixes - limited platform fixes Restored the Reset band selection action on the Local Status Page for supported MG51 and MG52 devices. Corrected 5G standalone signal statistics on MG52E devices so displayed values reflect the serving carrier when carrier aggregation is active. (MG-7293) Fixed one cause of unexpected restarts on MG51 cellular gateways when the cellular modem disconnected. (MG-7318) Legacy products notice When configured for this version, MG21(E) devices will run MG 4.1.6.
+
+--- html ---
+
+  <P><BR />Cellular gateways software versions MG 26.2.3 changelog</P>
+  <H3 id="toc-hId-459458166">&nbsp;</H3>
+  <DIV class="">
+   <H4 id="toc-hId-1150019640">Executive summary</H4>
+   <UL>
+    <LI><P class="">This MG 26.2 update restores the Local Status Page band-selection reset on supported MG51 and MG52 devices and improves 5G standalone signal reporting on MG52E.</P></LI>
+    <LI><P class="">HTTP traffic with certain headers is less likely to encounter an unexpected TCP reset.</P></LI>
+   </UL>
+   <H4 id="toc-hId--657434823">Bug fixes - general fixes</H4>
+   <UL>
+    <LI><P class="">As part of Cisco's ongoing commitment to proactive security and product quality, the MG engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities.</P></LI>
+    <LI><P class="">Reduced unexpected TCP connection resets when MG processed certain HTTP headers. (MX-54535)</P></LI>
+    <LI><P class="">Added automatic APN configuration for Digicel Aruba SIMs. (MG-7393)</P></LI>
+    <LI><P class="">Updated automatic APN configuration for select EE SIMs. (MG-7394)</P></LI>
+   </UL>
+   <H4 id="toc-hId-1830078010">Bug fixes - limited platform fixes</H4>
+   <UL>
+    <LI><P class="">Restored the Reset band selection action on the Local Status Page for supported MG51 and MG52 devices.</P></LI>
+    <LI><P class="">Corrected 5G standalone signal statistics on MG52E devices so displayed values reflect the serving carrier when carrier aggregation is active. (MG-7293)</P></LI>
+    <LI><P class="">Fixed one cause of unexpected restarts on MG51 cellular gateways when the cellular modem disconnected. (MG-7318)</P></LI>
+   </UL>
+   <H4 id="toc-hId-22623547">Legacy products notice</H4>
+   <UL>
+    <LI><P class="">When configured for this version, MG21(E) devices will run MG 4.1.6.</P></LI>
+   </UL>
+  </DIV>
+ 

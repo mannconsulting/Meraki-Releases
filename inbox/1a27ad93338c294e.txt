@@ -1,0 +1,40 @@
+id: 1a27ad93338c294e
+date: 2026-12-15T17:56:17Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mg-wireless-wan-firmware-is-now/bc-p/5591157#M652
+subject: Re: A new Recommended Release MG Wireless WAN firmware is now availabl
+author: mloraditch
+--- text ---
+This appears to be just a promotion to recommended: Cellular gateways software versions MG 26.1.5 changelog   Executive summary Improved active SIM status reporting in Dashboard. Corrected 5G standalone signal statistics on MG52E during carrier aggregation. Restored band-selection reset controls on MG51(E) and MG52(E) devices. Bug fixes - general fixes Fixed an issue where the Local Status Page reloads frequently on cellular state changes during debugging. (MG-7242) Fixed an issue on MG41 cellular gateways where Dashboard could show a working SIM as “Not Inserted.” (MG-6619) As part of Cisco's ongoing commitment to proactive security and product quality, the MG engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities. Bug fixes - limited platform fixes Fixed one cause of unexpected restarts on MG51 cellular gateways when the cellular modem disconnected. (MG-7318) Restored the Reset band selection control on the Local Status Page for MG51(E) and MG52(E) devices. Corrected 5G standalone signal statistics in Dashboard on MG52E so they reflect the primary carrier when carrier aggregation is active. (MG-7293) Legacy products notice When configured for this version, MG21(E) devices will run MG 4.1.6.
+
+--- html ---
+
+  <P>This appears to be just a promotion to recommended:<BR /><BR /></P>
+  <DIV class="">
+   Cellular gateways software versions MG 26.1.5 changelog
+  </DIV>
+  <H3 id="toc-hId-459456188">&nbsp;</H3>
+  <DIV class="">
+   <H4 id="toc-hId-1150017662">Executive summary</H4>
+   <UL>
+    <LI><P class="">Improved active SIM status reporting in Dashboard.</P></LI>
+    <LI><P class="">Corrected 5G standalone signal statistics on MG52E during carrier aggregation.</P></LI>
+    <LI><P class="">Restored band-selection reset controls on MG51(E) and MG52(E) devices.</P></LI>
+   </UL>
+   <H4 id="toc-hId--657436801">Bug fixes - general fixes</H4>
+   <UL>
+    <LI><P class="">Fixed an issue where the Local Status Page reloads frequently on cellular state changes during debugging. (MG-7242)</P></LI>
+    <LI><P class="">Fixed an issue on MG41 cellular gateways where Dashboard could show a working SIM as “Not Inserted.” (MG-6619)</P></LI>
+    <LI><P class="">As part of Cisco's ongoing commitment to proactive security and product quality, the MG engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities.</P></LI>
+   </UL>
+   <H4 id="toc-hId-1830076032">Bug fixes - limited platform fixes</H4>
+   <UL>
+    <LI><P class="">Fixed one cause of unexpected restarts on MG51 cellular gateways when the cellular modem disconnected. (MG-7318)</P></LI>
+    <LI><P class="">Restored the Reset band selection control on the Local Status Page for MG51(E) and MG52(E) devices.</P></LI>
+    <LI><P class="">Corrected 5G standalone signal statistics in Dashboard on MG52E so they reflect the primary carrier when carrier aggregation is active. (MG-7293)</P></LI>
+   </UL>
+   <H4 id="toc-hId-22621569">Legacy products notice</H4>
+   <UL>
+    <LI><P class="">When configured for this version, MG21(E) devices will run MG 4.1.6.</P></LI>
+   </UL>
+  </DIV>
+ 
