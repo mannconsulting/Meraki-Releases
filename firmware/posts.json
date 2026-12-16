@@ -2485,5 +2485,33 @@
     "subject": "A new Recommended Release MV Cameras firmware is now available",
     "post_time": "2026-12-10T17:00:24Z",
     "releaseType": "Recommended Release"
+  },
+  "5591148": {
+    "status": "captured",
+    "key": "MG/26.1.5",
+    "subject": "A new Recommended Release MG Wireless WAN firmware is now available",
+    "post_time": "2026-12-15T17:00:24Z",
+    "releaseType": "Recommended Release"
+  },
+  "5591159": {
+    "status": "captured",
+    "key": "MR/33.1.4",
+    "subject": "A new Generally Available MR Wireless firmware is now available",
+    "post_time": "2026-12-15T18:00:25Z",
+    "releaseType": "Generally Available"
+  },
+  "5591196": {
+    "status": "captured",
+    "key": "MS/18.1.10",
+    "subject": "A new Generally Available MS Switch firmware is now available",
+    "post_time": "2026-12-16T00:00:22Z",
+    "releaseType": "Generally Available"
+  },
+  "5591368": {
+    "status": "captured",
+    "key": "MG/26.2.3",
+    "subject": "A new Generally Available MG Wireless WAN firmware is now available",
+    "post_time": "2026-12-16T14:00:21Z",
+    "releaseType": "Generally Available"
   }
 }

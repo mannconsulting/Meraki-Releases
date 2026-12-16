@@ -1,0 +1,78 @@
+{
+  "family": "MS",
+  "version": "18.1.10",
+  "announcements": [
+    {
+      "post_id": "5591196",
+      "releaseType": "Generally Available",
+      "announced": "2026-12-16T00:00:22Z",
+      "post_subject": "A new Generally Available MS Switch firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/ba-p/5591196"
+    }
+  ],
+  "other_comments": [],
+  "source": "email",
+  "title": "Switches - MS software versions MS 18.1.10 changelog",
+  "changelog_comment_id": "5591199",
+  "changelog_author": "mloraditch",
+  "changelog_posted": "2026-12-16T00:30:41Z",
+  "sections": {
+    "Important alerts": [
+      "As part of Cisco's ongoing commitment to proactive security and product quality, the MS engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities.",
+      "MS-45667: MS130-24(P) switches will reboot twice during the upgrade process when transitioning to MS 18.1.8 (or later) from MS 18.1.7 or earlier. This behavior is expected, and is not indicative of a problem."
+    ],
+    "New feature highlights": [
+      "Group Policy ACL on MS130 & MS150",
+      "Maximum MAC support in MAC Allowlists",
+      "802.1x limited access mode with pre-auth GPACL",
+      "Local Status Page connectivity diagnostics enhancements",
+      "Layer 2 multicast live tool",
+      "Traffic Mirroring: RSPAN & VLAN Based SPAN"
+    ],
+    "General fixed issues": [
+      "MS-51810: Fixed an issue with IPv6 fragment reassembly which caused switches to reboot in some situations. It is possible to encounter this issue during an upgrade to MS 18.1.10, in which case it may be necessary to temporarily remove any sources of fragmented IPv6 packets from the network to allow the upgrade to complete successfully.",
+      "MS-52461: Fixed an issue that prevented clients from successfully booting in some PXE/WDS network boot imaging environments",
+      "MS-51790: Resolved a bug that prevented loop guard from automatically recovering in some circumstances when a secondary switch took over the STP root role",
+      "MS-51926: Fixed a bug that caused management plane instability when losing IPv6 connection to the upstream gateway",
+      "MS-52764: Fixed a bug that prevented DHCP offers from being correctly delivered to clients when those clients were in the same VLAN as the transit route to the originating remote DHCP server"
+    ],
+    "Ms150 fixed issues": [
+      "MS-50285: Fixed a crash triggered by large RADIUS VSA values",
+      "MS-51983: Resolved a bug that caused UDP unicast traffic to between primary and spare MX devices to be incorrectly dropped"
+    ],
+    "Ms425 fixed issues": [
+      "MS-48372: Fixed an issue that prevented multicast routing tables from being populated correctly when there were a large number of senders",
+      "MS-50147: Fixed a bug that caused regular periodic incorrect VRRP transitions in directly connected warm spare MS425 switches"
+    ],
+    "General known issues": [
+      "MS-36608: MS130 and MS150 switches may not properly display IPv6 RA packets in dashboard packet captures",
+      "MS-53805: Networks with routing loops may see unicasted DHCP requests incorrectly forwarded at L3, resulting in failed DHCP requests and possible reductions in network performance",
+      "MS-18166: MS devices running as a DHCP server may incorrectly show a lower number of “used” IP addresses than the actual number of assigned leases in the DHCP Live Tool. Clients may be unable to obtain a valid IP address if the available lease pool is exhausted without the DHCP Live Tool reporting the pool as exhausted."
+    ],
+    "Ms120 known issues": [
+      "MS-2938: Switches may fail to provide PoE power to legacy access points (always present)",
+      "MS-2728: Cable tests may report incorrect cable lengths"
+    ],
+    "Ms130 known issues": [
+      "MS-38070: MS130X mGig ports may fail to establish a link when both sides are forced to 100 Mbps full-duplex. If either side of the connection uses auto-negotiation the link will be established normally"
+    ],
+    "Ms150 known issues": [
+      "MS-38370: MS150 switches may intermittently negotiate USB-C Ethernet adapters at 10 Mbps half-duplex instead of the expected speed for the switchport, requiring a physical reseat to correct the issue.",
+      "MS-45624: Switches in stacked configurations may falsely report “Poor” ARP drop counter results that are inconsistent with the actual amount of ARP traffic received by the stack"
+    ],
+    "Ms350x known issues": [
+      "HWMS-375: Switches may experience an unexpected reboot (present since MS 15)"
+    ],
+    "Ms355 known issues": [
+      "HWMS-378: Switches in stacked configurations may experience some ports failing to reconnect after a firmware upgrade"
+    ],
+    "Ms425 known issues": [
+      "MS-54043: Switches in stacked configurations may periodically experience brief pauses in link aggregation sync when connected to peer devices that use LACP fast timers"
+    ]
+  },
+  "text": "Switches - MS software versions MS 18.1.10 changelog\nImportant alerts\nAs part of Cisco's ongoing commitment to proactive security and product quality, the MS engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities.\nMS-45667: MS130-24(P) switches will reboot twice during the upgrade process when transitioning to MS 18.1.8 (or later) from MS 18.1.7 or earlier. This behavior is expected, and is not indicative of a problem.\nNew feature highlights\nGroup Policy ACL on MS130 & MS150\nMaximum MAC support in MAC Allowlists\n802.1x limited access mode with pre-auth GPACL\nLocal Status Page connectivity diagnostics enhancements\nLayer 2 multicast live tool\nTraffic Mirroring: RSPAN & VLAN Based SPAN\nGeneral fixed issues\nMS-51810: Fixed an issue with IPv6 fragment reassembly which caused switches to reboot in some situations. It is possible to encounter this issue during an upgrade to MS 18.1.10, in which case it may be necessary to temporarily remove any sources of fragmented IPv6 packets from the network to allow the upgrade to complete successfully.\nMS-52461: Fixed an issue that prevented clients from successfully booting in some PXE/WDS network boot imaging environments\nMS-51790: Resolved a bug that prevented loop guard from automatically recovering in some circumstances when a secondary switch took over the STP root role\nMS-51926: Fixed a bug that caused management plane instability when losing IPv6 connection to the upstream gateway\nMS-52764: Fixed a bug that prevented DHCP offers from being correctly delivered to clients when those clients were in the same VLAN as the transit route to the originating remote DHCP server\nMs150 fixed issues\nMS-50285: Fixed a crash triggered by large RADIUS VSA values\nMS-51983: Resolved a bug that caused UDP unicast traffic to between primary and spare MX devices to be incorrectly dropped\nMs425 fixed issues\nMS-48372: Fixed an issue that prevented multicast routing tables from being populated correctly when there were a large number of senders\nMS-50147: Fixed a bug that caused regular periodic incorrect VRRP transitions in directly connected warm spare MS425 switches\nGeneral known issues\nMS-36608: MS130 and MS150 switches may not properly display IPv6 RA packets in dashboard packet captures\nMS-53805: Networks with routing loops may see unicasted DHCP requests incorrectly forwarded at L3, resulting in failed DHCP requests and possible reductions in network performance\nMS-18166: MS devices running as a DHCP server may incorrectly show a lower number of “used” IP addresses than the actual number of assigned leases in the DHCP Live Tool. Clients may be unable to obtain a valid IP address if the available lease pool is exhausted without the DHCP Live Tool reporting the pool as exhausted.\nMs120 known issues\nMS-2938: Switches may fail to provide PoE power to legacy access points (always present)\nMS-2728: Cable tests may report incorrect cable lengths\nMs130 known issues\nMS-38070: MS130X mGig ports may fail to establish a link when both sides are forced to 100 Mbps full-duplex. If either side of the connection uses auto-negotiation the link will be established normally\nMs150 known issues\nMS-38370: MS150 switches may intermittently negotiate USB-C Ethernet adapters at 10 Mbps half-duplex instead of the expected speed for the switchport, requiring a physical reseat to correct the issue.\nMS-45624: Switches in stacked configurations may falsely report “Poor” ARP drop counter results that are inconsistent with the actual amount of ARP traffic received by the stack\nMs350x known issues\nHWMS-375: Switches may experience an unexpected reboot (present since MS 15)\nMs355 known issues\nHWMS-378: Switches in stacked configurations may experience some ports failing to reconnect after a firmware upgrade\nMs425 known issues\nMS-54043: Switches in stacked configurations may periodically experience brief pauses in link aggregation sync when connected to peer devices that use LACP fast timers",
+  "html": "<DIV class=\"\">\n   Switches - MS software versions MS 18.1.10 changelog\n  </DIV>\n  <H3 id=\"toc-hId-459456314\">&nbsp;</H3>\n  <DIV class=\"\">\n   <H4 id=\"toc-hId-1150017788\">Important alerts</H4>\n   <UL>\n    <LI><P class=\"\">As part of Cisco's ongoing commitment to proactive security and product quality, the MS engineering team has conducted a comprehensive internal security review. This review resulted in one or more software hardening release(s) that address(e)s multiple internally discovered vulnerabilities.</P></LI>\n    <LI><P class=\"\">MS-45667: MS130-24(P) switches will reboot twice during the upgrade process when transitioning to MS 18.1.8 (or later) from MS 18.1.7 or earlier. This behavior is expected, and is not indicative of a problem.</P></LI>\n   </UL>\n   <H4 id=\"toc-hId--657436675\">New feature highlights</H4>\n   <UL>\n    <LI><P class=\"\">Group Policy ACL on MS130 &amp; MS150</P></LI>\n    <LI><P class=\"\">Maximum MAC support in MAC Allowlists</P></LI>\n    <LI><P class=\"\">802.1x limited access mode with pre-auth GPACL</P></LI>\n    <LI><P class=\"\">Local Status Page connectivity diagnostics enhancements</P></LI>\n    <LI><P class=\"\">Layer 2 multicast live tool</P></LI>\n    <LI><P class=\"\">Traffic Mirroring: RSPAN &amp; VLAN Based SPAN</P></LI>\n   </UL>\n   <H4 id=\"toc-hId-1830076158\">General fixed issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-51810: Fixed an issue with IPv6 fragment reassembly which caused switches to reboot in some situations. It is possible to encounter this issue during an upgrade to MS 18.1.10, in which case it may be necessary to temporarily remove any sources of fragmented IPv6 packets from the network to allow the upgrade to complete successfully.</P></LI>\n    <LI><P class=\"\">MS-52461: Fixed an issue that prevented clients from successfully booting in some PXE/WDS network boot imaging environments</P></LI>\n    <LI><P class=\"\">MS-51790: Resolved a bug that prevented loop guard from automatically recovering in some circumstances when a secondary switch took over the STP root role</P></LI>\n    <LI><P class=\"\">MS-51926: Fixed a bug that caused management plane instability when losing IPv6 connection to the upstream gateway</P></LI>\n    <LI><P class=\"\">MS-52764: Fixed a bug that prevented DHCP offers from being correctly delivered to clients when those clients were in the same VLAN as the transit route to the originating remote DHCP server</P></LI>\n   </UL>\n   <H4 id=\"toc-hId-22621695\">Ms150 fixed issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-50285: Fixed a crash triggered by large RADIUS VSA values</P></LI>\n    <LI><P class=\"\">MS-51983: Resolved a bug that caused UDP unicast traffic to between primary and spare MX devices to be incorrectly dropped</P></LI>\n   </UL>\n   <H4 id=\"toc-hId--1784832768\">Ms425 fixed issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-48372: Fixed an issue that prevented multicast routing tables from being populated correctly when there were a large number of senders</P></LI>\n    <LI><P class=\"\">MS-50147: Fixed a bug that caused regular periodic incorrect VRRP transitions in directly connected warm spare MS425 switches</P></LI>\n   </UL>\n   <H4 id=\"toc-hId-702680065\">General known issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-36608: MS130 and MS150 switches may not properly display IPv6 RA packets in dashboard packet captures</P></LI>\n    <LI><P class=\"\">MS-53805: Networks with routing loops may see unicasted DHCP requests incorrectly forwarded at L3, resulting in failed DHCP requests and possible reductions in network performance</P></LI>\n    <LI><P class=\"\">MS-18166: MS devices running as a DHCP server may incorrectly show a lower number of “used” IP addresses than the actual number of assigned leases in the DHCP Live Tool. Clients may be unable to obtain a valid IP address if the available lease pool is exhausted without the DHCP Live Tool reporting the pool as exhausted.</P></LI>\n   </UL>\n   <H4 id=\"toc-hId--1104774398\">Ms120 known issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-2938: Switches may fail to provide PoE power to legacy access points (always present)</P></LI>\n    <LI><P class=\"\">MS-2728: Cable tests may report incorrect cable lengths</P></LI>\n   </UL>\n   <H4 id=\"toc-hId-1382738435\">Ms130 known issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-38070: MS130X mGig ports may fail to establish a link when both sides are forced to 100 Mbps full-duplex. If either side of the connection uses auto-negotiation the link will be established normally</P></LI>\n   </UL>\n   <H4 id=\"toc-hId--424716028\">Ms150 known issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-38370: MS150 switches may intermittently negotiate USB-C Ethernet adapters at 10 Mbps half-duplex instead of the expected speed for the switchport, requiring a physical reseat to correct the issue.</P></LI>\n    <LI><P class=\"\">MS-45624: Switches in stacked configurations may falsely report “Poor” ARP drop counter results that are inconsistent with the actual amount of ARP traffic received by the stack</P></LI>\n   </UL>\n   <H4 id=\"toc-hId--1001299892\">Ms350x known issues</H4>\n   <UL>\n    <LI><P class=\"\">HWMS-375: Switches may experience an unexpected reboot (present since MS 15)</P></LI>\n   </UL>\n   <H4 id=\"toc-hId-1486212941\">Ms355 known issues</H4>\n   <UL>\n    <LI><P class=\"\">HWMS-378: Switches in stacked configurations may experience some ports failing to reconnect after a firmware upgrade</P></LI>\n   </UL>\n   <H4 id=\"toc-hId--321241522\">Ms425 known issues</H4>\n   <UL>\n    <LI><P class=\"\">MS-54043: Switches in stacked configurations may periodically experience brief pauses in link aggregation sync when connected to peer devices that use LACP fast timers</P></LI>\n   </UL>\n  </DIV>",
+  "verified": true,
+  "verify_note": null,
+  "fetched": "2026-12-16T15:40:10Z"
+}
