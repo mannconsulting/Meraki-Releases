@@ -1,0 +1,7 @@
+id: 1a2814cecb5a37cf
+date: 2026-12-17T00:00:25Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/ba-p/5591450
+subject: A new Generally Available MS Switch firmware is now available
+author: FirmwareBot
+--- text ---
+A new Generally Available MS Switch firmware version is available. Firmware MS 18.1.9 was released on 2026-12-16 and has been in this firmware category since 2026-12-17 UTC.

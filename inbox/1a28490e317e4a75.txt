@@ -1,0 +1,7 @@
+id: 1a28490e317e4a75
+date: 2026-12-17T15:12:30Z
+url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/bc-p/5591531#M662
+subject: Re: A new Generally Available MS Switch firmware is now available
+author: mloraditch
+--- text ---
+This release was pulled back from customer availability late yesterday. If you have deployed it, I suggest contacting Meraki Support to find out why and see if the issue may affect your environment. Whatever it is, hasn't been made public, but usually a software pull indicates a fairly big bug.
