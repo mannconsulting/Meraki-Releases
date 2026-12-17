@@ -2509,8 +2509,9 @@
       "Generally Available"
     ],
     "first_announced": "2026-10-14T16:00:05.102-07:00",
-    "last_announced": "2026-10-14T16:00:05.102-07:00",
+    "last_announced": "2026-12-17T00:00:25Z",
     "sections": [
+      "preamble",
       "Important alerts",
       "New feature highlights",
       "General fixed issues",

@@ -1,7 +1,0 @@
-id: 1a28027fb08e2c3a
-date: 2026-12-16T18:40:30Z
-url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/bc-p/5591422#M659
-subject: Re: A new Generally Available MS Switch firmware is now available
-author: Philip D'Ath
---- text ---
-Thank you FirmwareBot.

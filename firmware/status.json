@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T15:40:10Z",
-  "last_email_date": "2026-12-16T14:09:29Z",
+  "updated": "2026-12-17T15:32:53Z",
+  "last_email_date": "2026-12-17T15:12:30Z",
   "versions_indexed": 222,
   "pending": [],
   "recent": [
@@ -346,6 +346,39 @@
         "Bug fixes - general fixes",
         "Bug fixes - limited platform fixes",
         "Legacy products notice"
+      ],
+      "no_announcement": false,
+      "verified": true,
+      "verify_note": null
+    },
+    {
+      "event": "reannounced",
+      "key": "MS/18.1.9",
+      "releaseType": "Generally Available",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/ba-p/5591450",
+      "email_date": "2026-12-17T00:00:25Z",
+      "ingested": "2026-12-17T15:32:53Z"
+    },
+    {
+      "event": "updated",
+      "key": "MS/18.1.9",
+      "releaseType": "Generally Available",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/bc-p/5591530#M661",
+      "email_date": "2026-12-17T15:09:35Z",
+      "ingested": "2026-12-17T15:32:53Z",
+      "sections": [
+        "preamble",
+        "Important alerts",
+        "New feature highlights",
+        "General fixed issues",
+        "Ms150 fixed issues",
+        "Ms225 and ms250 fixed issues",
+        "General known issues",
+        "Ms120 known issues",
+        "Ms130 known issues",
+        "Ms150 known issues",
+        "Ms350x known issues",
+        "Ms355 known issues"
       ],
       "no_announcement": false,
       "verified": true,

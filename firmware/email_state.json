@@ -38,7 +38,11 @@
     "1a27c267d03d22f6": "2026-12-16T00:00:22Z",
     "1a27c42370aff682": "2026-12-16T00:30:41Z",
     "1a27f27892333be7": "2026-12-16T14:00:21Z",
-    "1a27f2fe6af8ba75": "2026-12-16T14:09:29Z"
+    "1a27f2fe6af8ba75": "2026-12-16T14:09:29Z",
+    "1a28027fb08e2c3a": "2026-12-16T18:40:30Z",
+    "1a2814cecb5a37cf": "2026-12-17T00:00:25Z",
+    "1a2848d4c5467c29": "2026-12-17T15:09:35Z",
+    "1a28490e317e4a75": "2026-12-17T15:12:30Z"
   },
   "announcements": [
     {
@@ -190,6 +194,16 @@
       "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-mg-wireless-wan-firmware-is-now/ba-p/5591368",
       "family": "MG",
       "version": "26.2.3"
+    },
+    {
+      "post_id": "5591450",
+      "slug": "a-new-generally-available-ms-switch-firmware-is-now-available",
+      "releaseType": "Generally Available",
+      "announced": "2026-12-17T00:00:25Z",
+      "post_subject": "A new Generally Available MS Switch firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/ba-p/5591450",
+      "family": "MS",
+      "version": "18.1.9"
     }
   ]
 }
