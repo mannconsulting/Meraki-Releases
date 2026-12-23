@@ -1,7 +1,0 @@
-id: 1a29b106b5671e92
-date: 2026-12-22T00:04:30Z
-url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/bc-p/5591957#M664
-subject: Re: A new Beta MR Wireless firmware is now available
-author: CMR
---- text ---
-Not MR any more: Firmware naming: Beginning with CWC 27.1.1, wireless firmware releases use the CWC prefix instead of MR. The naming format is CWC <calendar-year>.version.point-release (for example, CWC 27.1.1).     Access points software versions CWC 27.1.1 changelog Info Detailed release notes available at: https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/CWC_27.1.1_Release_Notes   

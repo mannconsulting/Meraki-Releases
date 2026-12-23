@@ -42,7 +42,9 @@
     "1a28027fb08e2c3a": "2026-12-16T18:40:30Z",
     "1a2814cecb5a37cf": "2026-12-17T00:00:25Z",
     "1a2848d4c5467c29": "2026-12-17T15:09:35Z",
-    "1a28490e317e4a75": "2026-12-17T15:12:30Z"
+    "1a28490e317e4a75": "2026-12-17T15:12:30Z",
+    "1a29b0da8e5df8f0": "2026-12-22T00:00:28Z",
+    "1a29b106b5671e92": "2026-12-22T00:04:30Z"
   },
   "announcements": [
     {
@@ -204,6 +206,16 @@
       "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-generally-available-ms-switch-firmware-is-now-available/ba-p/5591450",
       "family": "MS",
       "version": "18.1.9"
+    },
+    {
+      "post_id": "5591956",
+      "slug": "a-new-beta-mr-wireless-firmware-is-now-available",
+      "releaseType": "beta",
+      "announced": "2026-12-22T00:00:28Z",
+      "post_subject": "A new Beta MR Wireless firmware is now available",
+      "post_url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/ba-p/5591956",
+      "family": "MR",
+      "version": "2027.1.1"
     }
   ]
 }

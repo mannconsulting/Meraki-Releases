@@ -2520,5 +2520,15 @@
     "subject": "A new Generally Available MS Switch firmware is now available",
     "post_time": "2026-12-17T00:00:25Z",
     "releaseType": "Generally Available"
+  },
+  "5591956": {
+    "status": "pending",
+    "subject": "A new Beta MR Wireless firmware is now available",
+    "post_time": "2026-12-22T00:00:28Z",
+    "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/ba-p/5591956",
+    "releaseType": "beta",
+    "family_guess": "MR",
+    "version_guess": "2027.1.1",
+    "checked": "2026-12-23"
   }
 }
