@@ -1,8 +1,0 @@
-id: 1a2a47dbaa80a6be
-date: 2026-12-23T20:00:27Z
-url: https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/ba-p/5592147
-subject: A new Recommended Release MR Wireless firmware is now available
-author: FirmwareBot
---- text ---
-A new Recommended Release MR Wireless firmware version is available. Firmware MR 32.2.6 was released on 2026-12-23 and has been in this firmware category since 2026-12-23 UTC.
-

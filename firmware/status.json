@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T15:35:25Z",
-  "last_email_date": "2026-12-22T00:04:30Z",
+  "updated": "2026-12-24T15:30:31Z",
+  "last_email_date": "2026-12-23T20:00:27Z",
   "versions_indexed": 222,
   "pending": [
     {
@@ -11,6 +11,15 @@
       "releaseType": "beta",
       "family_guess": "MR",
       "version_guess": "2027.1.1"
+    },
+    {
+      "post_id": "5592147",
+      "subject": "A new Recommended Release MR Wireless firmware is now available",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/ba-p/5592147",
+      "post_time": "2026-12-23T20:00:27Z",
+      "releaseType": "Recommended Release",
+      "family_guess": "MR",
+      "version_guess": "32.2.6"
     }
   ],
   "recent": [
@@ -401,6 +410,14 @@
       "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-beta-mr-wireless-firmware-is-now-available/ba-p/5591956",
       "email_date": "2026-12-22T00:00:28Z",
       "ingested": "2026-12-23T15:35:25Z"
+    },
+    {
+      "event": "announced",
+      "key": "MR/32.2.6",
+      "releaseType": "Recommended Release",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/ba-p/5592147",
+      "email_date": "2026-12-23T20:00:27Z",
+      "ingested": "2026-12-24T15:30:31Z"
     }
   ]
 }

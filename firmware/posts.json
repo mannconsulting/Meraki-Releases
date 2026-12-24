@@ -2530,5 +2530,15 @@
     "family_guess": "MR",
     "version_guess": "2027.1.1",
     "checked": "2026-12-23"
+  },
+  "5592147": {
+    "status": "pending",
+    "subject": "A new Recommended Release MR Wireless firmware is now available",
+    "post_time": "2026-12-23T20:00:27Z",
+    "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/ba-p/5592147",
+    "releaseType": "Recommended Release",
+    "family_guess": "MR",
+    "version_guess": "32.2.6",
+    "checked": "2026-12-24"
   }
 }
