@@ -25,6 +25,10 @@ separately, so a copying slip in either shows up as a mismatch; the record is st
 but carries "verified": false and a note saying where the copies diverge. Add "retry: yes" to
 the header to resend a corrected copy of an email that was already ingested.
 
+A file too big for one connector write (64 KB) may be split into consecutive slices named
+<id>.part1of3.txt, <id>.part2of3.txt, <id>.part3of3.txt; they are joined in order once all
+have arrived, and left in the inbox until then (see gather_parts).
+
 A raw-email JSON envelope ({"id", "date", "subject", "html": whole email HTML}, or a list of
 them, in a .json file) is also accepted.
 
@@ -124,6 +128,43 @@ def parse_txt(raw):
     return env
 
 
+PART_RE = re.compile(r"^(?P<base>.+)\.part(?P<i>\d+)of(?P<n>\d+)\.txt$")
+
+
+def gather_parts(files):
+    """Group split relays, so a long changelog email can be relayed in pieces.
+
+    The briefing's GitHub connector caps one write at 64 KB, and a changelog
+    comment carries its text twice (plain text and HTML), so a long one (MR
+    32.2.6 on 2026-12-23 was 145 KB) cannot be pushed as one file. It is pushed
+    as <id>.part1of3.txt, <id>.part2of3.txt, ... in consecutive commits; the
+    parts are byte-for-byte slices of the single-file layout and are joined in
+    order. Every push runs this script, so a group that is not complete yet is
+    left in the inbox untouched (not parsed, not marked processed, not deleted)
+    and is picked up by the run after its last part lands.
+
+    Returns (entries, waiting): entries are plain paths or, for a complete
+    group, a tuple of its part paths in order; waiting lists incomplete groups.
+    """
+    plain, groups = [], {}
+    for fp in files:
+        m = PART_RE.match(os.path.basename(fp))
+        if not m:
+            plain.append(fp)
+            continue
+        g = groups.setdefault(m["base"], {"n": set(), "parts": {}})
+        g["n"].add(int(m["n"]))
+        g["parts"][int(m["i"])] = fp
+    entries, waiting = list(plain), []
+    for base, g in sorted(groups.items()):
+        n = max(g["n"])
+        if len(g["n"]) == 1 and sorted(g["parts"]) == list(range(1, n + 1)):
+            entries.append(tuple(g["parts"][i] for i in range(1, n + 1)))
+        else:
+            waiting.append({"id": base, "have": sorted(g["parts"]), "of": sorted(g["n"])})
+    return entries, waiting
+
+
 def squash(s):
     return re.sub(r"[\s ]+", "", html.unescape(s))
 
@@ -195,9 +236,12 @@ def main():
 
     files = sorted(glob.glob(os.path.join(args.inbox, "*.json")) +
                    glob.glob(os.path.join(args.inbox, "*.txt")))
+    files, waiting = gather_parts(files)
     envs = []
     for fp in files:
-        if fp.endswith(".txt"):
+        if isinstance(fp, tuple):  # a complete multi-part relay, joined in order
+            envs.append(parse_txt("".join(open(p, encoding="utf-8").read() for p in fp)))
+        elif fp.endswith(".txt"):
             envs.append(parse_txt(open(fp, encoding="utf-8").read()))
         else:
             data = json.load(open(fp))
@@ -348,9 +392,11 @@ def main():
 
     if not args.keep:
         for fp in files:
-            os.remove(fp)
+            for p in (fp if isinstance(fp, tuple) else (fp,)):
+                os.remove(p)
 
     print(json.dumps({"envelopes": len(envs), "already_processed": skipped,
+                      "waiting_for_parts": waiting,
                       "unparsed": unparsed, "events": events,
                       "pending": len(pending), "versions_indexed": len(index)}, indent=2))
     if unparsed:
