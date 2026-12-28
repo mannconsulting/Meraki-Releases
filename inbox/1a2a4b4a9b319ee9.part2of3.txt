@@ -1,0 +1,852 @@
+rupt the AP management VLAN</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-107168" target="_blank" rel="internal noopener nofollow noreferrer">MR-107168</A></P></TD>
+       <TD><P>MR36H</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.5, 32.2.5.1</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MAC-based authentication may assign rejected clients to the wrong VLAN</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-103731" target="_blank" rel="internal noopener nofollow noreferrer">MR-103731</A></P></TD>
+       <TD><P>MR56, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 7 APs may advertise an empty CDP device ID during initial setup</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-103275" target="_blank" rel="internal noopener nofollow noreferrer">MR-103275</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs may send Client Balancing updates when Client Balancing is disabled</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-100495" target="_blank" rel="internal noopener nofollow noreferrer">MR-100495</A></P></TD>
+       <TD><P>CW9162I, CW9176D1</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Clients using MAC authentication may lose connectivity after roaming between radios on the same AP</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-100249" target="_blank" rel="internal noopener nofollow noreferrer">MR-100249</A></P></TD>
+       <TD><P>MR56, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9178I clients may disconnect from 5 GHz after an AFC refresh</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-97027" target="_blank" rel="internal noopener nofollow noreferrer">MR-97027</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.3</P></LI>
+         <LI><P>33.1.2</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 7 APs may send four-address QoS data frames to wireless clients</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-93209" target="_blank" rel="internal noopener nofollow noreferrer">MR-93209</A></P></TD>
+       <TD><P>CW9172I, CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Cisco Umbrella domain exclusions may not apply to DNS queries over TCP</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-93390" target="_blank" rel="internal noopener nofollow noreferrer">MR-93390</A></P></TD>
+       <TD><P>All APs using Cisco Umbrella integration and domain exclusions</P></TD>
+       <TD>
+        <UL>
+         <LI><P>30.7.1</P></LI>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.7</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Teleworker VPN SSIDs may remain unavailable after failover to a secondary concentrator</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-99326" target="_blank" rel="internal noopener nofollow noreferrer">MR-99326</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Local Auth clients may stay connected past the session timeout after an 802.11r roam</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-103372" target="_blank" rel="internal noopener nofollow noreferrer">MR-103372</A></P></TD>
+       <TD><P>CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs may repeatedly reboot when an OWE Transition Mode SSID uses a non-ASCII name</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-106776" target="_blank" rel="internal noopener nofollow noreferrer">MR-106776</A></P></TD>
+       <TD><P>MR and CW APs that support OWE Transition Mode. Exact affected models are still being confirmed.</P></TD>
+       <TD>
+        <UL>
+         <LI><P>30.7.3</P></LI>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.5.1</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9172I APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-101697" target="_blank" rel="internal noopener nofollow noreferrer">MR-101697</A></P></TD>
+       <TD><P>CW9172I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR44, CW9162I, and CW9172I APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-93211" target="_blank" rel="internal noopener nofollow noreferrer">MR-93211</A></P></TD>
+       <TD><P>MR44, CW9162I, CW9172I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.5, 32.1.6, 32.1.7</P></LI>
+         <LI><P>32.2.1, 32.2.2, 32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR44, CW9172I, and CW9176I APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-86484" target="_blank" rel="internal noopener nofollow noreferrer">MR-86484</A></P></TD>
+       <TD><P>MR44, CW9172I, CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+         <LI><P>32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-87244" target="_blank" rel="internal noopener nofollow noreferrer">MR-87244</A></P></TD>
+       <TD><P>CW9176D1, CW9176I, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+         <LI><P>33.1.2, 33.1.3, 33.1.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR44 APs may experience an unexpected reboot</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-97460" target="_blank" rel="internal noopener nofollow noreferrer">MR-97460</A></P></TD>
+       <TD><P>MR44</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.7</P></LI>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+     </TBODY>
+    </TABLE>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--667910115">Known issues</H3>
+    <P>The known issues include unresolved reports from MR 32.2.5.1.</P>
+    <STRONG>Issue</STRONG>
+    <STRONG>ID</STRONG>
+    <STRONG>Confirmed affected models</STRONG>
+    <STRONG>Affected versions</STRONG> 
+    <TABLE>
+     <TBODY>
+      <TR>
+       <TD><P>CW9164I and CW9166I APs may stop responding to SNMPv3 requests</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-100515" target="_blank" rel="internal noopener nofollow noreferrer">MR-100515</A></P></TD>
+       <TD><P>CW9164I, CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.1, 32.2.2, 32.2.3, 32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.1, 33.1.2, 33.1.3, 33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9178I clients may experience several seconds of packet loss during LACP uplink failover</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-101261" target="_blank" rel="internal noopener nofollow noreferrer">MR-101261</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+         <LI><P>32.2.1, 32.2.2, 32.2.3, 32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9166I and CW9174I APs may stop forwarding RadSec authentication requests</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-103210" target="_blank" rel="internal noopener nofollow noreferrer">MR-103210</A></P></TD>
+       <TD><P>CW9166I, CW9174I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.3, 33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Electronic shelf-label service may restart and temporarily interrupt label updates</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-101244" target="_blank" rel="internal noopener nofollow noreferrer">MR-101244</A></P></TD>
+       <TD><P>MR46</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Multicast speaker streams may fail on Wi-Fi Personal Network SSIDs</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-89999" target="_blank" rel="internal noopener nofollow noreferrer">MR-89999</A></P></TD>
+       <TD><P>CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.1.6, 32.1.7</P></LI>
+         <LI><P>32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+         <LI><P>33.1.3, 33.1.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9166I APs may overreport non-802.11 utilization on 6 GHz</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-96859" target="_blank" rel="internal noopener nofollow noreferrer">MR-96859</A></P></TD>
+       <TD><P>CW9166I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.8</P></LI>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+         <LI><P>33.1.3, 33.1.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>6 GHz SSIDs may fail to start after AP initialization</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-100913" target="_blank" rel="internal noopener nofollow noreferrer">MR-100913</A></P></TD>
+       <TD><P>CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>The 5 GHz radio may stop beaconing while reporting 100% non-Wi-Fi utilization</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-106435" target="_blank" rel="internal noopener nofollow noreferrer">MR-106435</A></P></TD>
+       <TD><P>MR28, MR36H, MR78, CW9162I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.3, 33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Delayed LLDP advertisements after reboot may cause an incorrect switch-port profile</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-104380" target="_blank" rel="internal noopener nofollow noreferrer">MR-104380</A></P></TD>
+       <TD><P>CW9162I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9174I client throughput may drop when interference affects the secondary 80 MHz segment of a 160 MHz channel on 6 GHz</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-100310" target="_blank" rel="internal noopener nofollow noreferrer">MR-100310</A></P></TD>
+       <TD><P>CW9174I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.7</P></LI>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.3, 33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>An AP may lose uplink connectivity on a long 100 Mbps cable path through a PoE injector</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-77410" target="_blank" rel="internal noopener nofollow noreferrer">MR-77410</A></P></TD>
+       <TD><P>MR46, MR57</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.6, 31.1.7, 31.1.8</P></LI>
+         <LI><P>32.1.5</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR36H may keep requesting MAC-based authentication after a downstream client disconnects</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-109884" target="_blank" rel="internal noopener nofollow noreferrer">MR-109884</A></P></TD>
+       <TD><P>MR36H</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.1, 32.2.2, 32.2.3, 32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9176D1 clients may experience delays or loss of downlink traffic</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-107749" target="_blank" rel="internal noopener nofollow noreferrer">MR-107749</A></P></TD>
+       <TD><P>CW9176D1</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>CW9176I APs may continue sending RADIUS accounting updates after a client disconnects</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-108244" target="_blank" rel="internal noopener nofollow noreferrer">MR-108244</A></P></TD>
+       <TD><P>CW9176I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.4, 32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR46 2.4 GHz transmit power may remain below the configured value in Japan</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-105948" target="_blank" rel="internal noopener nofollow noreferrer">MR-105948</A></P></TD>
+       <TD><P>MR46</P></TD>
+       <TD>
+        <UL>
+         <LI><P>31.1.5.1</P></LI>
+         <LI><P>32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.1, 33.1.2, 33.1.3, 33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR44, MR57, MR76, and MR86 APs may reboot unexpectedly</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-106373" target="_blank" rel="internal noopener nofollow noreferrer">MR-106373</A></P></TD>
+       <TD><P>MR44, MR57, MR76, MR86</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.7</P></LI>
+         <LI><P>32.2.5, 32.2.5.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>APs may reboot following an unexpected radio-firmware exception</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-101632" target="_blank" rel="internal noopener nofollow noreferrer">MR-101632</A></P></TD>
+       <TD><P>MR57, CW9162I, CW9163E, CW9164I, CW9166I, CW9166D1, CW9176I, CW9178I</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+         <LI><P>32.2.4</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>MR57 APs may experience an unexpected reboot after a radio firmware failure</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-108421" target="_blank" rel="internal noopener nofollow noreferrer">MR-108421</A></P></TD>
+       <TD><P>MR57</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.5, 32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.3, 33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Wi-Fi 6 APs may experience an unexpected reboot after a radio firmware failure</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-109877" target="_blank" rel="internal noopener nofollow noreferrer">MR-109877</A></P></TD>
+       <TD><P>MR36, MR36H, MR44, MR46, MR46E, MR56, MR76, MR86</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.5.1, 32.2.6</P></LI>
+         <LI><P>33.1.4</P></LI>
+         <LI><P>CWC 27.1.1</P></LI>
+        </UL></TD>
+      </TR>
+     </TBODY>
+    </TABLE>
+   </DIV>
+  </DIV>
+  <DIV class="">
+   <H2 id="toc-hId--678413219">Campus Gateway</H2>
+   <DIV class="">
+    <H3 id="toc-hId-12148255">Fixed issues</H3>
+    <STRONG>Issue</STRONG>
+    <STRONG>ID</STRONG>
+    <STRONG>Confirmed affected models</STRONG>
+    <STRONG>Affected versions</STRONG> 
+    <TABLE>
+     <TBODY>
+      <TR>
+       <TD><P>Campus Gateway high-availability failover may interrupt client connectivity for 6–8 seconds after active-chassis power loss</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-99472" target="_blank" rel="internal noopener nofollow noreferrer">MR-99472</A></P></TD>
+       <TD><P>Campus Gateway</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.2.3</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Campus Gateway redundancy connection may stay down after a gateway rejoins a cluster</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-89459" target="_blank" rel="internal noopener nofollow noreferrer">MR-89459</A></P></TD>
+       <TD><P>Campus Gateway</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.6</P></LI>
+        </UL></TD>
+      </TR>
+      <TR>
+       <TD><P>Campus Gateway may reboot while processing a RADIUS session-control response</P></TD>
+       <TD><P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#mr-100945" target="_blank" rel="internal noopener nofollow noreferrer">MR-100945</A></P></TD>
+       <TD><P>CW9800H1-MCG</P></TD>
+       <TD>
+        <UL>
+         <LI><P>32.1.7</P></LI>
+         <LI><P>33.1.3</P></LI>
+        </UL></TD>
+      </TR>
+     </TBODY>
+    </TABLE>
+   </DIV>
+  </DIV>
+  <DIV class="">
+   <H2 id="toc-hId-1645151">MR access point fixed issue details</H2>
+   <DIV class="">
+    <H3 id="toc-hId-692206625">MR-107168 — Client Balancing disrupts the management VLAN</H3>
+    <DIV class="">
+     <H4 id="toc-hId-1382768099">Potential symptoms</H4>
+     <P>Traffic on the AP management VLAN may rise sharply as APs repeatedly exchange Client Balancing channel announcements. The resulting broadcast load can interrupt management connectivity and affect other devices on the same VLAN.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--424686364">Conditions</H4>
+     <P>The issue is confirmed in a deployment with hundreds of APs sharing a management VLAN. When APs lose track of one another’s radio channels, a new announcement can prompt many peers to announce their channels in turn. The exchange can recur as those peers update their records.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1001270228">Resolution</H4>
+     <P>The AP now sends its channel information directly to the newly detected AP. It also sizes its peer records for the network’s AP count and supported radio count, reducing repeated announcements when many APs share a VLAN.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1486242605">Workarounds</H4>
+     <P>In Dashboard, go to Wireless &gt; Configure &gt; Radio settings and disable “Client Balancing” in the RF profiles assigned to the affected APs. Keep it disabled on APs sharing the affected management VLAN until all affected APs on that VLAN are running corrected firmware. During this period, APs do not steer clients for load balancing.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--321211858">Confirmed affected models</H4>
+     <P>MR36H</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--2128666321">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.5, 32.2.5.1</P></LI>
+      <LI><P>33.1.3</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-229763793">MR-103731 — Rejected clients can enter the wrong VLAN</H3>
+    <DIV class="">
+     <H4 id="toc-hId--1448607951">Potential symptoms</H4>
+     <P>A client rejected by RADIUS may be assigned to the SSID’s default VLAN instead of the configured guest VLAN. This can give the client a different level of network access than intended.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1038904882">Conditions</H4>
+     <P>This can occur on SSIDs that use MAC-based access control and a RADIUS guest VLAN when the AP mishandles the authentication outcome during RADIUS failover.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--768549581">Resolution</H4>
+     <P>An explicit RADIUS rejection now retains its intended guest VLAN handling during failover. This keeps the client’s VLAN assignment consistent with the configured access policy.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1718963252">Workarounds</H4>
+     <P>No confirmed configuration workaround is available. Contact Meraki Support if the issue persists on an affected release.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--88491211">Confirmed affected models</H4>
+     <P>MR56, CW9178I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1197783733">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.4</P></LI>
+      <LI><P>33.1.3</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-1160646381">MR-103275 — Wi-Fi 7 APs advertise an empty CDP device ID</H3>
+    <DIV class="">
+     <H4 id="toc-hId--517725363">Potential symptoms</H4>
+     <P>A newly deployed or factory-reset Wi-Fi 7 AP may advertise an empty device ID in Cisco Discovery Protocol (CDP). An upstream access policy that uses CDP for device profiling may fail to identify the AP and delay provisioning.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1969787470">Conditions</H4>
+     <P>The issue occurs before an AP that supports both Meraki and Catalyst management has selected a management mode and retrieved its configuration. It affects deployments that use the advertised CDP device ID for onboarding or switch-port access policy.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-162333007">Resolution</H4>
+     <P>The AP now advertises its own MAC address as the CDP device ID before it retrieves a configuration. The value matches what Dashboard supplies after the AP retrieves its configuration.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1645121456">Workarounds</H4>
+     <P>No confirmed configuration workaround is available. Contact Meraki Support if the issue persists on an affected release.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-842391377">Confirmed affected models</H4>
+     <P>CW9178I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--965063086">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.4</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-1393367028">MR-100495 — APs send updates with Client Balancing disabled</H3>
+    <DIV class="">
+     <H4 id="toc-hId--285004716">Potential symptoms</H4>
+     <P>APs may continue to broadcast Client Balancing load updates every five minutes even when Client Balancing is disabled. Packet captures may show broadcasts on UDP port 61111. These messages report load and channel utilization. Client steering remains disabled.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1394297238">Conditions</H4>
+     <P>The behavior is confirmed on CW9162I and CW9176D1 APs running the listed firmware. A periodic channel-utilization reporting path can publish a load update without checking whether Client Balancing is enabled.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1093215595">Resolution</H4>
+     <P>The AP now checks whether Client Balancing is enabled before broadcasting a periodic load update. When the feature is disabled, it suppresses these updates.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--714238868">Workarounds</H4>
+     <P>No confirmed configuration workaround is available. The load updates do not themselves steer clients. Contact Meraki Support if the broadcasts conflict with monitoring or network policy.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1773273965">Confirmed affected models</H4>
+     <P>CW9162I, CW9176D1</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--34180498">Affected versions</H4>
+     <UL>
+      <LI><P>32.1.6</P></LI>
+      <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--1970717680">MR-100249 — Clients lose connectivity after roaming across radios</H3>
+    <DIV class="">
+     <H4 id="toc-hId-645877872">Potential symptoms</H4>
+     <P>A client using MAC authentication may stop forwarding traffic several minutes after it roams between radios on the same AP, even though the client remains associated and has completed authentication.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1161576591">Conditions</H4>
+     <P>The issue is confirmed on a dual-band MAC-authentication SSID when a client reassociates between the 5 GHz and 2.4 GHz radios on the same AP. Delayed cleanup of the previous radio association can clear the authorization state used by the active association approximately five minutes after the roam.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1325936242">Resolution</H4>
+     <P>The AP now preserves the authorization of the active radio association when it clears the previous association. This lets the client continue forwarding traffic after roaming between radios on the same AP.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--481518221">Workarounds</H4>
+     <DIV class="">
+      <P>Changing firmware restarts the AP and interrupts wireless service.</P>
+     </DIV>
+     <P>Contact Meraki Support for deployment-specific guidance before downgrading the affected AP to a compatible MR 31 release. Schedule the change during a maintenance window.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1590810743">Confirmed affected models</H4>
+     <P>MR56, CW9178I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-896702090">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--1039835092">MR-97027 — AFC refresh disconnects CW9178I clients on 5 GHz</H3>
+    <DIV class="">
+     <H4 id="toc-hId-1576760460">Potential symptoms</H4>
+     <P>Clients associated on 5 GHz may be disconnected shortly after the AP applies an updated Automated Frequency Coordination (AFC) power table. Affected clients may reconnect or move to another available band, but the event interrupts active sessions.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--230694003">Conditions</H4>
+     <P>The issue is confirmed on CW9178I APs operating in 6 GHz Standard Power mode while serving clients on 5 GHz. A periodic or manually initiated AFC refresh can trigger it when the AP is configured to report location information for Wi-Fi ranging. A configuration update can cause the AP to reapply unchanged location information and disconnect clients on 5 GHz.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--2038148466">Resolution</H4>
+     <P>The AP now reapplies location information when it initializes the ranging service or when the location values change. AFC refreshes and other configuration updates that leave those values unchanged no longer trigger the 5 GHz disconnection.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-449364367">Workarounds</H4>
+     <P>No confirmed configuration workaround is available. Avoid manually refreshing AFC unless needed for troubleshooting, and contact Meraki Support if periodic AFC updates repeatedly interrupt client service so current mitigation guidance can be provided.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1358090096">Confirmed affected models</H4>
+     <P>CW9178I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1129422737">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.3</P></LI>
+      <LI><P>33.1.2</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--807114445">MR-93209 — APs send four-address frames to wireless clients</H3>
+    <DIV class="">
+     <H4 id="toc-hId--1787324248">Potential symptoms</H4>
+     <P>A wireless client may stop receiving usable downstream traffic while remaining associated. macOS clients may require a manual Wi-Fi reconnect, while some Windows clients detect the lost gateway reachability and reconnect automatically.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-700188585">Conditions</H4>
+     <P>The issue is confirmed on CW9172I and CW9176I with meshing enabled during sustained traffic on the same AP at 80 MHz channel width. The AP can use the wrong forwarding mode and send four-address QoS data frames to an ordinary wireless client.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1107265878">Resolution</H4>
+     <P>The radio firmware stops learning a forwarding path that can cause the AP to send four-address data frames to an ordinary wireless client. The AP uses standard client addressing for downstream traffic.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1380246955">Workarounds</H4>
+     <P>Disable meshing to avoid the affected forwarding path, or disconnect and reconnect an impacted client to restore traffic temporarily. Disabling meshing removes wireless repeater capability and should be evaluated against deployment requirements.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--427207508">Confirmed affected models</H4>
+     <P>CW9172I, CW9176I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-2060305325">Affected versions</H4>
+     <UL>
+      <LI><P>31.1.8</P></LI>
+      <LI><P>32.1.6</P></LI>
+      <LI><P>32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-123768143">MR-93390 — Umbrella domain exclusions fail for DNS over TCP</H3>
+    <DIV class="">
+     <H4 id="toc-hId--1554603601">Potential symptoms</H4>
+     <P>DNS queries for a domain excluded from Cisco Umbrella inspection may be redirected to Umbrella when the client uses TCP. The same domain can resolve correctly over UDP but fail or return an incomplete result after the client retries over TCP, preventing access to the requested service.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-932909232">Conditions</H4>
+     <P>The SSID uses Cisco Umbrella integration and has a matching domain exclusion. The issue occurs for TCP-based DNS queries, including a TCP retry after a UDP response is marked truncated. The exclusion is applied to the UDP path but is not honored by the affected TCP forwarding path.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--874545231">Resolution</H4>
+     <P>DNS queries over TCP now follow the configured Cisco Umbrella domain exclusions. When an excluded domain requires TCP, the AP forwards it to the client’s configured DNS server. Exclusions therefore continue to apply when the resolver retries a truncated UDP response over TCP.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1983837753">Workarounds</H4>
+     <P>No confirmed configuration workaround is documented. Contact Meraki Support to confirm the DNS behavior and available firmware guidance. Removing DNS protection or changing resolver policy can affect security and service.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-503675080">Confirmed affected models</H4>
+     <P>All APs using Cisco Umbrella integration and domain exclusions</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1303779383">Affected versions</H4>
+     <UL>
+      <LI><P>30.7.1</P></LI>
+      <LI><P>31.1.8</P></LI>
+      <LI><P>32.1.7</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-1054650731">MR-99326 — Teleworker VPN SSIDs stay down after failover</H3>
+    <DIV class="">
+     <H4 id="toc-hId--623721013">Potential symptoms</H4>
+     <P>A teleworker VPN SSID may stop broadcasting after the primary concentrator becomes unavailable, preventing clients from connecting even though the configured secondary concentrator is reachable.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1863791820">Conditions</H4>
+     <P>The issue is intermittent. It affects teleworker VPN SSIDs with primary and secondary concentrators and active DHCP monitoring when there are no associated clients or ordinary tunnel traffic. After the AP restarts while only the secondary concentrator is available, the AP may continue reachability checks without completing the secure tunnel.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-56337357">Resolution</H4>
+     <P>The AP now waits for the secure tunnel to the secondary concentrator before sending its active DHCP monitoring probes. This prevents the probes from marking a reachable secondary concentrator unavailable while failover is still establishing the tunnel.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1751117106">Workarounds</H4>
+     <P>Restore reachability to the primary concentrator when possible. Contact Meraki Support before changing the primary and secondary concentrator configuration. Restarting the AP can bring the issue back.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-736395727">Confirmed affected models</H4>
+     <P>CW9178I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1071058736">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+      <LI><P>33.1.3</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-1985533319">MR-103372 — Local Auth timeout can be missed after roaming</H3>
+    <DIV class="">
+     <H4 id="toc-hId-307161575">Potential symptoms</H4>
+     <P>A Local Auth client that roams to another AP using 802.11r Fast Transition may stay connected and continue passing traffic after its session timeout expires. The client can miss the full reauthentication due at that time.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1500292888">Conditions</H4>
+     <P>The issue occurs on a Local Auth SSID when a client completes an 802.11r roam before the session timeout. The session timeout is derived from the configured Local Auth cache timeout. A 12-hour cache timeout yields a session timeout of 2 hours and 59 minutes.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-987219945">Resolution</H4>
+     <P>After an 802.11r roam, the destination AP now enforces the original session timeout. At expiry, a roaming client can briefly disconnect and reconnect to complete full authentication. A client that stays on the same AP can reauthenticate in place.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--820234518">Workarounds</H4>
+     <P>No confirmed configuration workaround corrects the missed reauthentication on affected firmware. Contact Meraki Support if clients remain connected beyond the expected session timeout. Changing the Local Auth cache timeout changes how often clients are due to reauthenticate.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1667278315">Confirmed affected models</H4>
+     <P>CW9166I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--140176148">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--2076713330">MR-106776 — Non-ASCII OWE transition SSID names can cause reboots</H3>
+    <DIV class="">
+     <H4 id="toc-hId-539882222">Potential symptoms</H4>
+     <P>An affected AP may repeatedly reboot after receiving an OWE Transition Mode configuration. Wireless service remains unavailable or is repeatedly interrupted because the AP cannot start the configured wireless network.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1267572241">Conditions</H4>
+     <P>OWE Transition Mode must be enabled and paired with an open SSID whose name contains non-ASCII characters. The behavior has been reproduced with several character sets, including Japanese and Korean characters and accented Latin letters. The paired open SSID name is incorrectly represented in the wireless-service configuration and is rejected when the service starts.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1918102533">Resolution</H4>
+     <P>The AP now preserves the original bytes of both names in an OWE transition pair and checks each name’s length after decoding it. A valid non-ASCII name no longer prevents wireless service from starting.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-110648070">Workarounds</H4>
+     <DIV class="">
+      <P>Renaming the SSIDs can interrupt wireless service. Clients must use the new network names.</P>
+     </DIV>
+     <P>Temporarily rename both SSIDs in the OWE transition pair to names containing only ASCII letters, digits, hyphens, and underscores, with 1–32 bytes per name. For example, OWE-Open and OWE-Encrypted avoid the problematic escaping. Each SSID advertises the other member’s name, so both names must meet this restriction.</P>
+     <P>Avoid non-ASCII characters, double quotes, backslashes, dollar signs, and control characters in either name. Simply shortening a name that still contains these characters is not a complete workaround: the AP can start with an incorrect advertised peer SSID even when the generated name fits within the size limit.</P>
+     <P>If repeated reboots prevent the AP from applying the renamed configuration, temporarily remove OWE transition pairing in the network configuration while restoring connectivity. Apply the safe names before restoring pairing. Rebooting repeatedly with the same configuration does not remove the trigger.</P>
+     <P>OWE-only operation is an alternative where all required clients support OWE, but it removes the legacy open-client fallback.</P>
+     <P>Validate this workaround on an affected AP before applying it more widely. After restoring transition pairing, verify that wireless service starts normally, repeated reboots stop, and both OWE-capable and legacy open clients can connect.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1696806393">Confirmed affected models</H4>
+     <P>MR and CW APs that support OWE Transition Mode. Exact affected models are still being confirmed.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-790706440">Affected versions</H4>
+     <UL>
+      <LI><P>30.7.3</P></LI>
+      <LI><P>31.1.8</P></LI>
+      <LI><P>32.1.6</P></LI>
+      <LI><P>32.2.5.1</P></LI>
+      <LI><P>33.1.3</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--1145830742">MR-101697 — Unexpected reboots on CW9172I</H3>
+    <DIV class="">
+     <H4 id="toc-hId-1470764810">Potential symptoms</H4>
+     <P>CW9172I APs may experience an unexpected reboot, temporarily interrupting wireless connectivity for associated clients.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--336689653">Conditions</H4>
+     <P>A radio-firmware failure is associated with these reboots. Similar diagnostic signatures can represent different failure paths, and no specific customer configuration or traffic sequence is confirmed as a trigger.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--2144144116">Resolution</H4>
+     <P>The updated radio firmware addresses the identified failure in coordination between radios. Contact Meraki Support if reboots recur so Support can determine whether they follow the same failure path.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-343368717">Workarounds</H4>
+     <P>No confirmed configuration workaround is available. Contact Meraki Support if reboots recur so the diagnostic signature can be confirmed and appropriate firmware guidance provided.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1464085746">Confirmed affected models</H4>
+     <P>CW9172I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1721589028">Affected versions</H4>
+     <UL>
+      <LI><P>32.2.4, 32.2.5, 32.2.5.1</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId--214948154">MR-93211 — Reboots during protected client reassociation</H3>
+    <DIV class="">
+     <H4 id="toc-hId--1893319898">Potential symptoms</H4>
+     <P>MR44, CW9162I, and CW9172I APs may experience an unexpected reboot, disconnecting associated clients and temporarily making wireless service unavailable while the AP restarts.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-594192935">Conditions</H4>
+     <P>The issue occurs intermittently during client reassociation activity involving Protected Management Frames (PMF). Available engineering evidence associates it with incomplete cleanup of a previous protected client association during rapid reassociation, but the exact traffic sequence needed to trigger it is not fully characterized.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--1213261528">Resolution</H4>
+     <P>The wireless driver now completes cleanup of the previous protected client association before releasing its state. This addresses the identified reboot when reassociation overlaps that cleanup.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1274251305">Workarounds</H4>
+     <P>No confirmed configuration workaround is available. The AP recovers by rebooting, but associated clients are disconnected during the restart. Contact Meraki Support if repeated reboots occur.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--533203158">Confirmed affected models</H4>
+     <P>MR44, CW9162I, CW9172I</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1954309675">Affected versions</H4>
+     <UL>
+      <LI><P>32.1.5, 32.1.6, 32.1.7</P></LI>
+      <LI><P>32.2.1, 32.2.2, 32.2.3, 32.2.4, 32.2.5, 32.2.5.1</P></LI>
+     </UL>
+     <P><A href="https://documentation.meraki.com/Wireless/Product_Information/Compatibility_and_Firmware/MR_32.2.6_Release_Notes#release-summary" target="_blank" rel="internal noopener nofollow noreferrer">Back to MR access point summary</A></P>
+    </DIV>
+   </DIV>
+   <DIV class="">
+    <H3 id="toc-hId-17772493">MR-86484 — Reboots associated with wireless timer cleanup</H3>
+    <DIV class="">
+     <H4 id="toc-hId--1660599251">Potential symptoms</H4>
+     <P>MR44, CW9172I, and CW9176I APs may experience an unexpected reboot, disconnecting associated clients and temporarily interrupting wireless service while the AP restarts.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-1027358428">Conditions</H4>
+     <P>Available engineering evidence includes more than one timer-related failure path. Some reports involve cleanup of Protected Management Frames (PMF) security-query timers, while other reports have a different timer-failure signature. A specific configuration or traffic trigger is not confirmed, and matching reboot reports require Support correlation.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId--780096035">Resolution</H4>
+     <P>The wireless driver now completes security-query timer cleanup before recycling the previous client’s state. This addresses the confirmed Protected Management Frames timer failure. Other timer-related reboot signatures can have separate causes and require Support diagnosis.</P>
+    </DIV>
+    <DIV class="">
+     <H4 id="toc-hId-170741679
