@@ -1435,6 +1435,29 @@
       "Potential workarounds"
     ]
   },
+  "MR/32.2.6": {
+    "family": "MR",
+    "version": "32.2.6",
+    "file": "MR/32.2.6.json",
+    "releaseTypes": [
+      "Recommended Release"
+    ],
+    "first_announced": "2026-12-23T20:00:27Z",
+    "last_announced": "2026-12-23T20:00:27Z",
+    "sections": [
+      "preamble",
+      "Security fixes",
+      "Fixed issues",
+      "Known issues",
+      "Potential symptoms",
+      "Conditions",
+      "Resolution",
+      "Workarounds",
+      "Confirmed affected models",
+      "Affected versions",
+      "Potential workarounds"
+    ]
+  },
   "MR/33.1.1": {
     "family": "MR",
     "version": "33.1.1",

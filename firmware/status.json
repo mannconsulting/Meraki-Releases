@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-28T17:18:19Z",
-  "last_email_date": "2026-12-23T20:00:27Z",
-  "versions_indexed": 222,
+  "updated": "2026-12-28T17:18:46Z",
+  "last_email_date": "2026-12-23T21:00:28Z",
+  "versions_indexed": 223,
   "pending": [
     {
       "post_id": "5591956",
@@ -11,15 +11,6 @@
       "releaseType": "beta",
       "family_guess": "MR",
       "version_guess": "2027.1.1"
-    },
-    {
-      "post_id": "5592147",
-      "subject": "A new Recommended Release MR Wireless firmware is now available",
-      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/ba-p/5592147",
-      "post_time": "2026-12-23T20:00:27Z",
-      "releaseType": "Recommended Release",
-      "family_guess": "MR",
-      "version_guess": "32.2.6"
     }
   ],
   "recent": [
@@ -418,6 +409,30 @@
       "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/ba-p/5592147",
       "email_date": "2026-12-23T20:00:27Z",
       "ingested": "2026-12-24T15:30:31Z"
+    },
+    {
+      "event": "captured",
+      "key": "MR/32.2.6",
+      "releaseType": "Recommended Release",
+      "url": "https://community.cisco.com/t5/meraki-firmware-upgrades-feed/a-new-recommended-release-mr-wireless-firmware-is-now-available/bc-p/5592156#M666",
+      "email_date": "2026-12-23T21:00:28Z",
+      "ingested": "2026-12-28T17:18:46Z",
+      "sections": [
+        "preamble",
+        "Security fixes",
+        "Fixed issues",
+        "Known issues",
+        "Potential symptoms",
+        "Conditions",
+        "Resolution",
+        "Workarounds",
+        "Confirmed affected models",
+        "Affected versions",
+        "Potential workarounds"
+      ],
+      "no_announcement": false,
+      "verified": true,
+      "verify_note": null
     }
   ]
 }
